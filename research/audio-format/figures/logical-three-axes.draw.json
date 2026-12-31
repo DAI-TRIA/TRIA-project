@@ -1,0 +1,477 @@
+{
+  "width": 1100,
+  "height": 605,
+  "background": "#ffffff",
+  "elements": [
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 46,
+      "text": "Three logical axes and exact dependencies",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 32,
+      "text-anchor": "start",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 80,
+      "text": "Time tiles x channel role x waveform hierarchy (schematic, not a chip)",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 45,
+      "y1": 97,
+      "x2": 1055,
+      "y2": 97,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "rect",
+      "x": 55,
+      "y": 125,
+      "width": 205,
+      "height": 80,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 157.5,
+      "y": 156,
+      "text": "Tile t",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 157.5,
+      "y": 183,
+      "text": "1536 frames",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "rect",
+      "x": 450,
+      "y": 125,
+      "width": 205,
+      "height": 80,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 552.5,
+      "y": 156,
+      "text": "Tile t+1",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 552.5,
+      "y": 183,
+      "text": "next time tile",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "rect",
+      "x": 845,
+      "y": 125,
+      "width": 205,
+      "height": 80,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 947.5,
+      "y": 156,
+      "text": "Tile t+2",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 947.5,
+      "y": 183,
+      "text": "next time tile",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 260,
+      "y1": 165,
+      "x2": 450,
+      "y2": 165,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 450,
+      "y1": 165,
+      "x2": 439.3560609266486,
+      "y2": 170.5413501064978,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 450,
+      "y1": 165,
+      "x2": 439.3560609266486,
+      "y2": 159.4586498935022,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 655,
+      "y1": 165,
+      "x2": 845,
+      "y2": 165,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 845,
+      "y1": 165,
+      "x2": 834.3560609266486,
+      "y2": 170.5413501064978,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 845,
+      "y1": 165,
+      "x2": 834.3560609266486,
+      "y2": 159.4586498935022,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 158,
+      "y1": 205,
+      "x2": 158,
+      "y2": 255,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 158,
+      "y1": 255,
+      "x2": 152.4586498935022,
+      "y2": 244.35606092664858,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 158,
+      "y1": 255,
+      "x2": 163.5413501064978,
+      "y2": 244.35606092664858,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "rect",
+      "x": 55,
+      "y": 255,
+      "width": 430,
+      "height": 90,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 270.0,
+      "y": 286,
+      "text": "C: reference branch",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 270.0,
+      "y": 313,
+      "text": "coarse node + phase residuals",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "rect",
+      "x": 615,
+      "y": 255,
+      "width": 430,
+      "height": 90,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 830.0,
+      "y": 286,
+      "text": "D: dependent branch",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 830.0,
+      "y": 313,
+      "text": "coarse node + phase residuals",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 485,
+      "y1": 300,
+      "x2": 615,
+      "y2": 300,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 615,
+      "y1": 300,
+      "x2": 604.3560609266486,
+      "y2": 305.5413501064978,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 615,
+      "y1": 300,
+      "x2": 604.3560609266486,
+      "y2": 294.4586498935022,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 270,
+      "y1": 345,
+      "x2": 270,
+      "y2": 405,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 270,
+      "y1": 405,
+      "x2": 264.4586498935022,
+      "y2": 394.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 270,
+      "y1": 405,
+      "x2": 275.5413501064978,
+      "y2": 394.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 830,
+      "y1": 345,
+      "x2": 830,
+      "y2": 405,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 830,
+      "y1": 405,
+      "x2": 824.4586498935022,
+      "y2": 394.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 830,
+      "y1": 405,
+      "x2": 835.5413501064978,
+      "y2": 394.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "rect",
+      "x": 55,
+      "y": 405,
+      "width": 430,
+      "height": 90,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 270.0,
+      "y": 436,
+      "text": "C hierarchy / time differences",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 270.0,
+      "y": 463,
+      "text": "decode C first at each matching node",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "rect",
+      "x": 615,
+      "y": 405,
+      "width": 430,
+      "height": 90,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 830.0,
+      "y": 436,
+      "text": "D exact residuals",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 830.0,
+      "y": 463,
+      "text": "add integer prediction from C",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 485,
+      "y1": 450,
+      "x2": 615,
+      "y2": 450,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 615,
+      "y1": 450,
+      "x2": 604.3560609266486,
+      "y2": 455.5413501064978,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 615,
+      "y1": 450,
+      "x2": 604.3560609266486,
+      "y2": 444.4586498935022,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 540,
+      "text": "Role can be L, R, mid/side or quiet-channel anchor; this is not source separation.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 20,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 571,
+      "text": "Most original tiles selected depth 0 (494/500); depth 1 selected 6, depth 2 selected 0.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 20,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    }
+  ],
+  "data": {
+    "kind": "illustrative logical diagram",
+    "original_tiles_depth": [
+      494,
+      6,
+      0
+    ],
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "f389b09222536bcd0d26e7d065a440c38a5d6fbeeaeb81b1c4bb5b4871a18426",
+    "png_sha256": "1571e8b8865fa3173c8f3dcb86fc485cc392bd450ab6d80dccf896b13a2c5d0c"
+  }
+}

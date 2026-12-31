@@ -1,0 +1,131 @@
+{
+  "development-track": {
+    "stages_bytes": [
+      [
+        "Raw PCM",
+        3072000
+      ],
+      [
+        "Direct / class trials",
+        2334872
+      ],
+      [
+        "6-branch / ternary",
+        1795884
+      ],
+      [
+        "Integer branch",
+        1698036
+      ],
+      [
+        "3rd delta + Rice",
+        1481484
+      ],
+      [
+        "Spatial gain anchor",
+        1461502
+      ],
+      [
+        "3-axis adaptive Rice",
+        1366054
+      ],
+      [
+        "Central fixed",
+        1343380
+      ],
+      [
+        "Central reselect",
+        1341725
+      ],
+      [
+        "Periodic central",
+        1328298
+      ],
+      [
+        "FLAC level 8",
+        1373255
+      ]
+    ],
+    "basis": "original development material, total container sizes except raw PCM",
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "8b4a5a07e4c1beff4c08dda37be8b03a6a107446cbd20533f0db03f09eb4f1a0",
+    "png_sha256": "91616f6aea8b27ba22e573e01bab65e0b76086baa117a9d92ee72acf3e6a0f27"
+  },
+  "five-source-comparison": {
+    "cases_bytes": [
+      [
+        "Original",
+        1373255,
+        1343380,
+        1328298
+      ],
+      [
+        "Sparse",
+        524003,
+        551066,
+        520182
+      ],
+      [
+        "Dense",
+        1521013,
+        1531135,
+        1524921
+      ],
+      [
+        "Transient",
+        888789,
+        783706,
+        783200
+      ],
+      [
+        "Delay diagnostic",
+        317610,
+        347627,
+        336120
+      ]
+    ],
+    "columns": [
+      "source",
+      "FLAC8",
+      "frozen central",
+      "later selected"
+    ],
+    "basis": "measured container sizes; later selection is post-hoc",
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "1b2baa9ad4376e3b692b6ab88a055cb647bae2ca09c7b495f5251c83c6cf7774",
+    "png_sha256": "f2411fbcbae8c87ed9daaa53a48fd777bb46aff498d71af3e6ddf07161c045f8"
+  },
+  "logical-three-axes": {
+    "kind": "illustrative logical diagram",
+    "original_tiles_depth": [
+      494,
+      6,
+      0
+    ],
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "f389b09222536bcd0d26e7d065a440c38a5d6fbeeaeb81b1c4bb5b4871a18426",
+    "png_sha256": "1571e8b8865fa3173c8f3dcb86fc485cc392bd450ab6d80dccf896b13a2c5d0c"
+  },
+  "central-pipe": {
+    "kind": "schematic plus measured central-reselected byte counts",
+    "central_B": 726716,
+    "left_B": 193706,
+    "right_B": 417915,
+    "metadata_B": 3388,
+    "total_B": 1341725,
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "c5530ef9f1107b90e546eeee3c11826f4f60a811719ae0f6a00752f736fbdc69",
+    "png_sha256": "793a57cd4c16eec07c5fdf7d452d56c0120862735af94c37818297f24c649435"
+  },
+  "playback-bridge": {
+    "kind": "measured isolated conversion",
+    "TFP1_B": 1354113,
+    "verbatim_FLAC_B": 3078414,
+    "PCM_B": 3072000,
+    "arena_B": 1048576,
+    "process_RSS_KiB": 3328,
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "d816a20213e829cec6afe70abd0e3a0e42db736ea4fb073193c8dd4148bd805e",
+    "png_sha256": "c30bd8149f2d514376cef9006984c29a72298d731f8338e5f02dd4c24d2fa781"
+  }
+}

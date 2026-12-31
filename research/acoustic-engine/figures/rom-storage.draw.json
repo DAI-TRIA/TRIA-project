@@ -1,0 +1,281 @@
+{
+  "width": 1100,
+  "height": 570,
+  "background": "#ffffff",
+  "elements": [
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 46,
+      "text": "175 sound settings: parameter storage",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 32,
+      "text-anchor": "start",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 80,
+      "text": "128 GM programs plus 47 percussion settings; not 175 verified real instruments",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 45,
+      "y1": 97,
+      "x2": 1055,
+      "y2": 97,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "line",
+      "x1": 325.0,
+      "y1": 133,
+      "x2": 325.0,
+      "y2": 410,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "text",
+      "x": 325.0,
+      "y": 440,
+      "text": "0",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 477.22222222222223,
+      "y1": 133,
+      "x2": 477.22222222222223,
+      "y2": 410,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "text",
+      "x": 477.22222222222223,
+      "y": 440,
+      "text": "2000",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 629.4444444444445,
+      "y1": 133,
+      "x2": 629.4444444444445,
+      "y2": 410,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "text",
+      "x": 629.4444444444445,
+      "y": 440,
+      "text": "4000",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 781.6666666666667,
+      "y1": 133,
+      "x2": 781.6666666666667,
+      "y2": 410,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "text",
+      "x": 781.6666666666667,
+      "y": 440,
+      "text": "6000",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 933.8888888888889,
+      "y1": 133,
+      "x2": 933.8888888888889,
+      "y2": 410,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "text",
+      "x": 933.8888888888889,
+      "y": 440,
+      "text": "8000",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 313,
+      "y": 170,
+      "text": "48 B payload / setting",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 325,
+      "y": 149,
+      "width": 639.3333333333334,
+      "height": 37,
+      "fill": "#8aabb9",
+      "rx": 4
+    },
+    {
+      "tag": "text",
+      "x": 974.3333333333334,
+      "y": 175,
+      "text": "8,400 B",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 313,
+      "y": 250,
+      "text": "24 B payload / setting",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 325,
+      "y": 229,
+      "width": 319.6666666666667,
+      "height": 37,
+      "fill": "#167d8b",
+      "rx": 4
+    },
+    {
+      "tag": "text",
+      "x": 654.6666666666667,
+      "y": 255,
+      "text": "4,200 B",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 313,
+      "y": 330,
+      "text": "24 B bank + header",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 325,
+      "y": 309,
+      "width": 324.53777777777776,
+      "height": 37,
+      "fill": "#26785f",
+      "rx": 4
+    },
+    {
+      "tag": "text",
+      "x": 659.5377777777778,
+      "y": 335,
+      "text": "4,264 B",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 667.5,
+      "y": 474,
+      "text": "Bytes (actual artifact accounting)",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 511,
+      "text": "24 B stores physical parameters; expansion to FP32 and FP64 setup happen at note-on.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 541,
+      "text": "The optional nine-setting quality overlay is 314 B, separate from the base bank.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    }
+  ],
+  "data": {
+    "bytes": [
+      8400,
+      4200,
+      4264
+    ],
+    "items": 175,
+    "record_widths_B": [
+      48,
+      24
+    ],
+    "header_B": 64,
+    "optional_overlay_B": 314,
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "4177f520b899191b891524dc8d9bbb58a927e9d377609dd8822d5d1317802bf6",
+    "png_sha256": "b8a2211e9f40dd225ea40c135b746025d102a510920cb35cb7dc68de42f6aaff"
+  }
+}

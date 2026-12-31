@@ -1,0 +1,5 @@
+sample,PCM_B,best_exact_encoding_before_secondary_B,best_exact_after_secondary_B,FLAC_B
+sine,48000,49770,27149,10083
+harmonic,48000,49770,26306,10489
+chirp,48000,48770,39775,12082
+decay noise,48000,41458,41400,40143

@@ -1,0 +1,3 @@
+sample,frames,PCM_B,previous_periodic_B,binary_model_no_state_reuse_B,binary_model_with_reuse_B,ternary_model_with_reuse_B,ternary_model_zero_implicit_B,zero_central_residual_samples
+sine,6144,24576,2958,2434,1650,1682,1666,6144
+decay,6144,24576,2770,2434,1650,1682,1666,6144

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="586" viewBox="0 0 1100 586">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="45" y="46" font-family="DejaVu Sans, sans-serif" font-size="32" text-anchor="start" font-weight="bold" fill="#193448">0.1: prediction and staged decoding</text>
+  <text x="45" y="80" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#4d6574">68 single-note bank; SNR medians, matched byte costs within each ternary/binary pair</text>
+  <line x1="45" y1="97" x2="1055" y2="97" stroke="#d4e2e6" stroke-width="2"/>
+  <line x1="340.0" y1="123" x2="340.0" y2="466" stroke="#d4e2e6" stroke-width="2"/>
+  <text x="340.0" y="494" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">0</text>
+  <line x1="448.3333333333333" y1="123" x2="448.3333333333333" y2="466" stroke="#d4e2e6" stroke-width="2"/>
+  <text x="448.3333333333333" y="494" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">10</text>
+  <line x1="556.6666666666666" y1="123" x2="556.6666666666666" y2="466" stroke="#d4e2e6" stroke-width="2"/>
+  <text x="556.6666666666666" y="494" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">20</text>
+  <line x1="665.0" y1="123" x2="665.0" y2="466" stroke="#d4e2e6" stroke-width="2"/>
+  <text x="665.0" y="494" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">30</text>
+  <line x1="773.3333333333333" y1="123" x2="773.3333333333333" y2="466" stroke="#d4e2e6" stroke-width="2"/>
+  <text x="773.3333333333333" y="494" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">40</text>
+  <line x1="881.6666666666666" y1="123" x2="881.6666666666666" y2="466" stroke="#d4e2e6" stroke-width="2"/>
+  <text x="881.6666666666666" y="494" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">50</text>
+  <line x1="990.0" y1="123" x2="990.0" y2="466" stroke="#d4e2e6" stroke-width="2"/>
+  <text x="990.0" y="494" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">60</text>
+  <text x="328" y="156" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="end" font-weight="normal" fill="#193448">3-beat ternary</text>
+  <rect x="340" y="135" width="373.20833333333337" height="30" fill="#167d8b" rx="3"/>
+  <text x="721.2083333333334" y="156" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#193448">34.45</text>
+  <text x="328" y="204" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="end" font-weight="normal" fill="#193448">Matched binary</text>
+  <rect x="340" y="183" width="387.4" height="30" fill="#8aabb9" rx="3"/>
+  <text x="735.4" y="204" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#193448">35.76</text>
+  <text x="328" y="252" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="end" font-weight="normal" fill="#193448">5-beat ternary</text>
+  <rect x="340" y="231" width="582.5083333333333" height="30" fill="#167d8b" rx="3"/>
+  <text x="930.5083333333333" y="252" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#193448">53.77</text>
+  <text x="328" y="300" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="end" font-weight="normal" fill="#193448">Matched binary</text>
+  <rect x="340" y="279" width="603.3083333333333" height="30" fill="#8aabb9" rx="3"/>
+  <text x="951.3083333333333" y="300" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#193448">55.69</text>
+  <text x="328" y="348" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="end" font-weight="normal" fill="#193448">Wrong 3-beat history</text>
+  <rect x="340" y="327" width="247.86666666666667" height="30" fill="#ba623f" rx="3"/>
+  <text x="595.8666666666667" y="348" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#193448">22.88</text>
+  <text x="328" y="396" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="end" font-weight="normal" fill="#193448">Common-base 3-beat</text>
+  <rect x="340" y="375" width="373.20833333333337" height="30" fill="#26785f" rx="3"/>
+  <text x="721.2083333333334" y="396" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#193448">34.45</text>
+  <text x="328" y="444" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="end" font-weight="normal" fill="#193448">Common-base 5-beat</text>
+  <rect x="340" y="423" width="581.425" height="30" fill="#26785f" rx="3"/>
+  <text x="929.425" y="444" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#193448">53.67</text>
+  <text x="665.0" y="528" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#4d6574">SNR (dB)</text>
+  <text x="45" y="559" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#4d6574">Higher SNR is waveform fidelity here, not a listening score. Wrong-history row is a failure.</text>
+</svg>

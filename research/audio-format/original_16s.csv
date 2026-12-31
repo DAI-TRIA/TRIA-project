@@ -1,0 +1,24 @@
+id,method,condition,file_B,percent_PCM,percent_FLAC8,selection_scope,evidence
+00,PCM16,raw PCM; no WAV header,3072000,100.0,223.70208,none,source
+01,FLAC5,"standard, bitexact padding0 metadata stripped",1377734,44.84811,100.32616,fixed level,FLAC reference
+02,FLAC8,"standard, bitexact padding0 metadata stripped",1373255,44.70231,100.0,fixed level,FLAC reference
+03,Direct 11 ternary beats + entropy,24/96 PCM values; no classification,2343356,76.28112,170.64245,development min,music codec
+04,5 beats + exact integer residual + LZMA1,96 PCM values; 1 class,2334872,76.00495,170.02465,development min,music codec
+05,"6 classes, 5 beats + exact residual + LZMA1",96 PCM values; class map included,2339060,76.14128,170.32962,development min within 6 classes,music codec
+06,Six-way two-depth hierarchy + ternary + LZMA1,subdivide6,1795884,58.45977,130.77571,development min,hierarchy
+07,Six-way two-depth hierarchy + integer planes + LZMA1,subdivide6,1698036,55.27461,123.65045,development min,hierarchy
+08,Fixed third difference + Rice,mid-side; no hierarchy,1481484,48.22539,107.8812,development min,hierarchy
+09,Sparse L/C/R + ternary LZMA1,3072 frames,1586826,51.65449,115.55217,development min,stereo three
+10,Sparse L/C/R + Rice,3072 frames,1474955,48.01286,107.40576,development min,stereo three
+11,"Common anchor, integer gain only","3072 frames, no lag",1461502,47.57493,106.42612,development min,stereo three
+12,Adaptive three-axis + ternary LZMA1,"1536 frames, 494/6/0 depth counts",1508624,49.10885,109.85753,development min,3d codec
+13,Adaptive three-axis + Rice,"1536 frames, depth 0/1/2=494/6/0",1366054,44.4679,99.47563,development min,3d codec
+14,Central partition only,"exact existing values, reset Rice",1361118,44.30723,99.11619,control,central pipe
+15,Central continuous-history Rice + LZMA1,"central order unchanged, sides unchanged",1343380,43.72982,97.82451,fixed after development,central variants
+16,Central order reselection + Rice LZMA1,sides unchanged,1341725,43.67594,97.704,development min,central pipe
+17,Central integer periodic predictor,local cost incl lag/gain; Rice LZMA1,1328298,43.23887,96.72625,development min,central periodic
+18,Six-component model + binary coefficient storage,exact central residual; side same,1328739,43.25322,96.75836,development min,6n model
+19,Same six-component model + ternary storage,same coefficient precision,1328774,43.25436,96.76091,development min,6n model
+20,Ternary model + six-phase aligned zeros,includes fixed LUT + alignment headers,1328886,43.25801,96.76906,development min within aligned candidate,6n model
+21,TFP1 bounded pages,"depth0 only, Rice + page zlib or raw",1354113,44.0792,98.60609,separate converter profile,FLAC converter lab
+22,Standard FLAC verbatim stream from TFP1,"transport output, not compact store",3078414,100.20879,224.16915,converter output,FLAC converter lab

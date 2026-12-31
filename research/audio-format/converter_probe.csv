@@ -1,0 +1,4 @@
+sample,fs,bit_depth,channels,frames,PCM_B,TFP1_B,FLAC_verbatim_B,PCM_exact
+original,48000,16,2,768000,3072000,1354113,3078414,True
+analytic_extremes,96000,24,2,10753,64518,16458,64656,True
+uniform_noise,48000,16,2,9216,36864,36976,36978,True

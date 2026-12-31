@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="605" viewBox="0 0 1100 605">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="45" y="46" font-family="DejaVu Sans, sans-serif" font-size="32" text-anchor="start" font-weight="bold" fill="#193448">Three logical axes and exact dependencies</text>
+  <text x="45" y="80" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#4d6574">Time tiles x channel role x waveform hierarchy (schematic, not a chip)</text>
+  <line x1="45" y1="97" x2="1055" y2="97" stroke="#d4e2e6" stroke-width="2"/>
+  <rect x="55" y="125" width="205" height="80" fill="#edf4f6" rx="10"/>
+  <text x="157.5" y="156" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">Tile t</text>
+  <text x="157.5" y="183" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">1536 frames</text>
+  <rect x="450" y="125" width="205" height="80" fill="#edf4f6" rx="10"/>
+  <text x="552.5" y="156" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">Tile t+1</text>
+  <text x="552.5" y="183" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">next time tile</text>
+  <rect x="845" y="125" width="205" height="80" fill="#edf4f6" rx="10"/>
+  <text x="947.5" y="156" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">Tile t+2</text>
+  <text x="947.5" y="183" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">next time tile</text>
+  <line x1="260" y1="165" x2="450" y2="165" stroke="#193448" stroke-width="2.2"/>
+  <line x1="450" y1="165" x2="439.3560609266486" y2="170.5413501064978" stroke="#193448" stroke-width="2.2"/>
+  <line x1="450" y1="165" x2="439.3560609266486" y2="159.4586498935022" stroke="#193448" stroke-width="2.2"/>
+  <line x1="655" y1="165" x2="845" y2="165" stroke="#193448" stroke-width="2.2"/>
+  <line x1="845" y1="165" x2="834.3560609266486" y2="170.5413501064978" stroke="#193448" stroke-width="2.2"/>
+  <line x1="845" y1="165" x2="834.3560609266486" y2="159.4586498935022" stroke="#193448" stroke-width="2.2"/>
+  <line x1="158" y1="205" x2="158" y2="255" stroke="#193448" stroke-width="2.2"/>
+  <line x1="158" y1="255" x2="152.4586498935022" y2="244.35606092664858" stroke="#193448" stroke-width="2.2"/>
+  <line x1="158" y1="255" x2="163.5413501064978" y2="244.35606092664858" stroke="#193448" stroke-width="2.2"/>
+  <rect x="55" y="255" width="430" height="90" fill="#edf4f6" rx="10"/>
+  <text x="270.0" y="286" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">C: reference branch</text>
+  <text x="270.0" y="313" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">coarse node + phase residuals</text>
+  <rect x="615" y="255" width="430" height="90" fill="#edf4f6" rx="10"/>
+  <text x="830.0" y="286" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">D: dependent branch</text>
+  <text x="830.0" y="313" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">coarse node + phase residuals</text>
+  <line x1="485" y1="300" x2="615" y2="300" stroke="#193448" stroke-width="2.2"/>
+  <line x1="615" y1="300" x2="604.3560609266486" y2="305.5413501064978" stroke="#193448" stroke-width="2.2"/>
+  <line x1="615" y1="300" x2="604.3560609266486" y2="294.4586498935022" stroke="#193448" stroke-width="2.2"/>
+  <line x1="270" y1="345" x2="270" y2="405" stroke="#193448" stroke-width="2.2"/>
+  <line x1="270" y1="405" x2="264.4586498935022" y2="394.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <line x1="270" y1="405" x2="275.5413501064978" y2="394.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <line x1="830" y1="345" x2="830" y2="405" stroke="#193448" stroke-width="2.2"/>
+  <line x1="830" y1="405" x2="824.4586498935022" y2="394.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <line x1="830" y1="405" x2="835.5413501064978" y2="394.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <rect x="55" y="405" width="430" height="90" fill="#edf4f6" rx="10"/>
+  <text x="270.0" y="436" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">C hierarchy / time differences</text>
+  <text x="270.0" y="463" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">decode C first at each matching node</text>
+  <rect x="615" y="405" width="430" height="90" fill="#edf4f6" rx="10"/>
+  <text x="830.0" y="436" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">D exact residuals</text>
+  <text x="830.0" y="463" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">add integer prediction from C</text>
+  <line x1="485" y1="450" x2="615" y2="450" stroke="#193448" stroke-width="2.2"/>
+  <line x1="615" y1="450" x2="604.3560609266486" y2="455.5413501064978" stroke="#193448" stroke-width="2.2"/>
+  <line x1="615" y1="450" x2="604.3560609266486" y2="444.4586498935022" stroke="#193448" stroke-width="2.2"/>
+  <text x="45" y="540" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#4d6574">Role can be L, R, mid/side or quiet-channel anchor; this is not source separation.</text>
+  <text x="45" y="571" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#4d6574">Most original tiles selected depth 0 (494/500); depth 1 selected 6, depth 2 selected 0.</text>
+</svg>

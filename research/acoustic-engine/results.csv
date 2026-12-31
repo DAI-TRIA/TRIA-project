@@ -1,0 +1,30 @@
+version,metric,value,unit,condition,evidence
+0.1,decoder_as_source_snr,90.244,dB,220 Hz decay model at 44100 samples,archived isolated test
+0.1,decoder_as_source_sample_count,44100,samples,44100 Hz,archived isolated test
+0.1,source_recording_bytes,0,B,mathematical excitation no recorded source,archived isolated test
+0.1,generated_residual_packet,12906,B,generated packet not instrument ROM,archived isolated test
+0.1,single_note_pcm,692332,B,68-note bank,archived test independently reaggregated
+0.1,single_note_flac,508385,B,68-note bank 68 exact,archived test
+0.1,recipe_same_note_median,2.94,dB,23 notes 256 B recipe,archived test
+0.1,recipe_same_note_hybrid_median,5.87,dB,23 notes with 8ms excitation,archived test
+0.1,recipe_unseen_note_median,-1.68,dB,10 notes flute and trumpet,archived test
+0.1,physical_compute_contracts_satisfied,15,contracts,defined 21 contracts,archived test
+0.2,native_board,37416,B,tested native shared library,archived measured file length
+0.2,48B_bank,8400,B,175 settings,archived measured file length
+0.2,skill_addition,104,B,isolated interface,archived measured file length
+0.3,native_board,37776,B,tested native shared library,independently checked actual file length
+0.3,board_source,14248,B,C++ source not distributed,archived measured file length
+0.3,board_header,921,B,C++ source not distributed,archived measured file length
+0.3,sound_settings,175,settings,128 melodic plus 47 percussion,archived test
+0.3,parameter_payload,4200,B,24 B times 175,derived checked total
+0.3,validation_header,64,B,one bank header,checked actual file layout
+0.3,parameter_bank,4264,B,payload and one header,independently checked actual file length
+0.3,optional_overlay,314,B,80 B plus 9 times 26 B,independently checked actual file length
+0.3,skill_addition,152,B,isolated interface,archived measured file length
+0.3,compute_added_functions,0,functions,existing Compute used for setup and check,archived record
+0.3,24B_vs_48B_snr_median,92.5636,dB,44100 Hz same model 175 patches,archived test
+0.3,24B_vs_48B_snr_median,92.5373,dB,48000 Hz same model 175 patches,archived test
+0.3,median_speedup_normal,1.129,ratio,144 conditions per version,archived test
+0.3,median_speedup_low,1.102,ratio,144 conditions per version,archived test
+0.3,paced_late_blocks,17,blocks,180 timed blocks 44100 Hz 256 frames heavy 32 voices,archived test
+0.3,paced_late_blocks,27,blocks,180 timed blocks 48000 Hz 128 frames heavy 64 voices,archived test

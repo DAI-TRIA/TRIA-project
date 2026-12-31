@@ -1,0 +1,8 @@
+condition,bytes_basis,median_snr_db,sample_count
+periodic_3beat_ternary,248438,34.45,68
+matched_binary_3beat,248438,35.76,68
+periodic_5beat_ternary,392978,53.77,68
+matched_binary_5beat,392978,55.69,68
+invalid_3beat_decode_5beat_history_equivalent,248438,22.88,68
+common_3beat_history_3beat_output,248438,34.45,68
+common_3beat_history_5beat_output,392978,53.67,68

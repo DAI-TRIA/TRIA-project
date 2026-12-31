@@ -1,0 +1,345 @@
+{
+  "width": 1100,
+  "height": 522,
+  "background": "#ffffff",
+  "elements": [
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 46,
+      "text": "Playback bridge: storage vs interchange",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 32,
+      "text-anchor": "start",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 80,
+      "text": "Measured isolated TFP1 prototype, original 16-second source",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 45,
+      "y1": 97,
+      "x2": 1055,
+      "y2": 97,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "rect",
+      "x": 35,
+      "y": 135,
+      "width": 320,
+      "height": 88,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 195.0,
+      "y": 166,
+      "text": "TFP1 storage",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 195.0,
+      "y": 193,
+      "text": "1,354,113 B",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "rect",
+      "x": 390,
+      "y": 135,
+      "width": 320,
+      "height": 88,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 550.0,
+      "y": 166,
+      "text": "C conversion",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 550.0,
+      "y": 193,
+      "text": "1 MiB dedicated arena",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "rect",
+      "x": 745,
+      "y": 135,
+      "width": 320,
+      "height": 88,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 905.0,
+      "y": 166,
+      "text": "Standard FLAC",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 905.0,
+      "y": 193,
+      "text": "3,078,414 B verbatim",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 355,
+      "y1": 179,
+      "x2": 390,
+      "y2": 179,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 390,
+      "y1": 179,
+      "x2": 379.3560609266486,
+      "y2": 184.5413501064978,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 390,
+      "y1": 179,
+      "x2": 379.3560609266486,
+      "y2": 173.4586498935022,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 710,
+      "y1": 179,
+      "x2": 745,
+      "y2": 179,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 745,
+      "y1": 179,
+      "x2": 734.3560609266486,
+      "y2": 184.5413501064978,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 745,
+      "y1": 179,
+      "x2": 734.3560609266486,
+      "y2": 173.4586498935022,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 905,
+      "y1": 223,
+      "x2": 905,
+      "y2": 280,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 905,
+      "y1": 280,
+      "x2": 899.4586498935022,
+      "y2": 269.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 905,
+      "y1": 280,
+      "x2": 910.5413501064978,
+      "y2": 269.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "rect",
+      "x": 745,
+      "y": 280,
+      "width": 320,
+      "height": 88,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 905.0,
+      "y": 311,
+      "text": "FFmpeg decoder",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 905.0,
+      "y": 338,
+      "text": "independently decoded",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 745,
+      "y1": 324,
+      "x2": 710,
+      "y2": 324,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 710,
+      "y1": 324,
+      "x2": 720.6439390733514,
+      "y2": 318.4586498935022,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 710,
+      "y1": 324,
+      "x2": 720.6439390733514,
+      "y2": 329.5413501064978,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "rect",
+      "x": 390,
+      "y": 280,
+      "width": 320,
+      "height": 88,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 550.0,
+      "y": 311,
+      "text": "Restored PCM",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 550.0,
+      "y": 338,
+      "text": "3,072,000 B exact",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 420,
+      "text": "Measured process peak RSS: 3,328 KiB; separate from the reserved arena.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 20,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 454,
+      "text": "FLAC is the temporary/streaming interchange format, not the smaller stored format.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 20,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 488,
+      "text": "Physical player, hardware ROM and guaranteed real-time playback remain unverified.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 20,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    }
+  ],
+  "data": {
+    "kind": "measured isolated conversion",
+    "TFP1_B": 1354113,
+    "verbatim_FLAC_B": 3078414,
+    "PCM_B": 3072000,
+    "arena_B": 1048576,
+    "process_RSS_KiB": 3328,
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "d816a20213e829cec6afe70abd0e3a0e42db736ea4fb073193c8dd4148bd805e",
+    "png_sha256": "c30bd8149f2d514376cef9006984c29a72298d731f8338e5f02dd4c24d2fa781"
+  }
+}

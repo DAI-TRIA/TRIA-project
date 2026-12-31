@@ -1,0 +1,526 @@
+{
+  "width": 1100,
+  "height": 584,
+  "background": "#ffffff",
+  "elements": [
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 46,
+      "text": "Same five sources: relative to FLAC level 8",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 32,
+      "text-anchor": "start",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 80,
+      "text": "Full file bytes; negative is smaller, positive is larger",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 45,
+      "y1": 97,
+      "x2": 1055,
+      "y2": 97,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "line",
+      "x1": 392.3076923076923,
+      "y1": 138,
+      "x2": 392.3076923076923,
+      "y2": 498,
+      "stroke": "#d4e2e6",
+      "stroke-width": 1
+    },
+    {
+      "tag": "text",
+      "x": 392.3076923076923,
+      "y": 526,
+      "text": "-12%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 486.9230769230769,
+      "y1": 138,
+      "x2": 486.9230769230769,
+      "y2": 498,
+      "stroke": "#d4e2e6",
+      "stroke-width": 1
+    },
+    {
+      "tag": "text",
+      "x": 486.9230769230769,
+      "y": 526,
+      "text": "-8%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 581.5384615384615,
+      "y1": 138,
+      "x2": 581.5384615384615,
+      "y2": 498,
+      "stroke": "#d4e2e6",
+      "stroke-width": 1
+    },
+    {
+      "tag": "text",
+      "x": 581.5384615384615,
+      "y": 526,
+      "text": "-4%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 676.1538461538462,
+      "y1": 138,
+      "x2": 676.1538461538462,
+      "y2": 498,
+      "stroke": "#193448",
+      "stroke-width": 2
+    },
+    {
+      "tag": "text",
+      "x": 676.1538461538462,
+      "y": 526,
+      "text": "+0%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 770.7692307692307,
+      "y1": 138,
+      "x2": 770.7692307692307,
+      "y2": 498,
+      "stroke": "#d4e2e6",
+      "stroke-width": 1
+    },
+    {
+      "tag": "text",
+      "x": 770.7692307692307,
+      "y": 526,
+      "text": "+4%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 865.3846153846154,
+      "y1": 138,
+      "x2": 865.3846153846154,
+      "y2": 498,
+      "stroke": "#d4e2e6",
+      "stroke-width": 1
+    },
+    {
+      "tag": "text",
+      "x": 865.3846153846154,
+      "y": 526,
+      "text": "+8%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 960.0,
+      "y1": 138,
+      "x2": 960.0,
+      "y2": 498,
+      "stroke": "#d4e2e6",
+      "stroke-width": 1
+    },
+    {
+      "tag": "text",
+      "x": 960.0,
+      "y": 526,
+      "text": "+12%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 330,
+      "y": 182,
+      "text": "Original",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 624.6951837898894,
+      "y": 148,
+      "width": 51.45866236395682,
+      "height": 21,
+      "fill": "#8aabb9",
+      "rx": 2
+    },
+    {
+      "tag": "text",
+      "x": 616.6951837898894,
+      "y": 165,
+      "text": "-2.18%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 598.7169563163095,
+      "y": 175,
+      "width": 77.43688983753668,
+      "height": 21,
+      "fill": "#167d8b",
+      "rx": 2
+    },
+    {
+      "tag": "text",
+      "x": 590.7169563163095,
+      "y": 192,
+      "text": "-3.27%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 330,
+      "y": 252,
+      "text": "Sparse",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 676.1538461538462,
+      "y": 218,
+      "width": 122.16419342285019,
+      "height": 21,
+      "fill": "#8aabb9",
+      "rx": 2
+    },
+    {
+      "tag": "text",
+      "x": 806.3180395766964,
+      "y": 235,
+      "text": "+5.16%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 658.9055964007254,
+      "y": 245,
+      "width": 17.24824975312083,
+      "height": 21,
+      "fill": "#167d8b",
+      "rx": 2
+    },
+    {
+      "tag": "text",
+      "x": 650.9055964007254,
+      "y": 262,
+      "text": "-0.73%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 330,
+      "y": 322,
+      "text": "Dense",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 676.1538461538462,
+      "y": 288,
+      "width": 15.741103512542509,
+      "height": 21,
+      "fill": "#8aabb9",
+      "rx": 2
+    },
+    {
+      "tag": "text",
+      "x": 699.8949496663887,
+      "y": 305,
+      "text": "+0.67%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 676.1538461538462,
+      "y": 315,
+      "width": 6.077478020847138,
+      "height": 21,
+      "fill": "#167d8b",
+      "rx": 2
+    },
+    {
+      "tag": "text",
+      "x": 690.2313241746933,
+      "y": 332,
+      "text": "+0.26%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 330,
+      "y": 392,
+      "text": "Transient",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 396.4904935038228,
+      "y": 358,
+      "width": 279.6633526500234,
+      "height": 21,
+      "fill": "#8aabb9",
+      "rx": 2
+    },
+    {
+      "tag": "text",
+      "x": 406.4904935038228,
+      "y": 375,
+      "text": "-11.82%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 395.1438469821124,
+      "y": 385,
+      "width": 281.0099991717338,
+      "height": 21,
+      "fill": "#167d8b",
+      "rx": 2
+    },
+    {
+      "tag": "text",
+      "x": 405.1438469821124,
+      "y": 402,
+      "text": "-11.88%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#ffffff"
+    },
+    {
+      "tag": "text",
+      "x": 330,
+      "y": 462,
+      "text": "Delay diagnostic",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 676.1538461538462,
+      "y": 428,
+      "width": 223.5501086237839,
+      "height": 21,
+      "fill": "#8aabb9",
+      "rx": 2
+    },
+    {
+      "tag": "text",
+      "x": 907.7039547776301,
+      "y": 445,
+      "text": "+9.45%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 676.1538461538462,
+      "y": 455,
+      "width": 137.852300717135,
+      "height": 21,
+      "fill": "#167d8b",
+      "rx": 2
+    },
+    {
+      "tag": "text",
+      "x": 822.0061468709812,
+      "y": 472,
+      "text": "+5.83%",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 65,
+      "y": 112,
+      "width": 27,
+      "height": 17,
+      "fill": "#8aabb9"
+    },
+    {
+      "tag": "text",
+      "x": 101,
+      "y": 128,
+      "text": "Frozen central",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 325,
+      "y": 112,
+      "width": 27,
+      "height": 17,
+      "fill": "#167d8b"
+    },
+    {
+      "tag": "text",
+      "x": 361,
+      "y": 128,
+      "text": "Later post-hoc minimum",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 561,
+      "text": "Totals: frozen -1.47%, later selected -2.85%. The 20% reduction goal is outside this axis.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    }
+  ],
+  "data": {
+    "cases_bytes": [
+      [
+        "Original",
+        1373255,
+        1343380,
+        1328298
+      ],
+      [
+        "Sparse",
+        524003,
+        551066,
+        520182
+      ],
+      [
+        "Dense",
+        1521013,
+        1531135,
+        1524921
+      ],
+      [
+        "Transient",
+        888789,
+        783706,
+        783200
+      ],
+      [
+        "Delay diagnostic",
+        317610,
+        347627,
+        336120
+      ]
+    ],
+    "columns": [
+      "source",
+      "FLAC8",
+      "frozen central",
+      "later selected"
+    ],
+    "basis": "measured container sizes; later selection is post-hoc",
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "1b2baa9ad4376e3b692b6ab88a055cb647bae2ca09c7b495f5251c83c6cf7774",
+    "png_sha256": "f2411fbcbae8c87ed9daaa53a48fd777bb46aff498d71af3e6ddf07161c045f8"
+  }
+}

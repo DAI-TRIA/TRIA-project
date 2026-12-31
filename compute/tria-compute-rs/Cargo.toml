@@ -1,0 +1,16 @@
+[package]
+name = "tria_compute"
+version = "0.3.2"
+edition = "2021"
+license = "Apache-2.0"
+description = "TRIA Compute RS: Zero-dependency deterministic compute, N6 ternary logic, PNG/SVG rendering, pure-math audio synthesis, formant sound experiment, Skill ROM routing, and FFT analysis CLI & MCP server"
+
+[[bin]]
+name = "tria_compute"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

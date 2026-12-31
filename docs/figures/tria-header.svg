@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-labelledby="title desc">
+<title id="title">TRIA · Ternary computing</title>
+<desc id="desc">The 6N octahedron connects six N6 elements with twelve edges. Each element uses the states minus one, zero and plus one.</desc>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0b1426"/><stop offset="1" stop-color="#112e40"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="#8bcbda" opacity=".21"/></pattern>
+</defs>
+<rect width="1120" height="260" fill="url(#bg)" rx="16"/>
+<rect x="542" width="578" height="260" fill="url(#grid)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="49" y="139" font-size="119" font-weight="bold" letter-spacing="5" fill="#f5fbff">TRIA</text>
+<text x="56" y="201" font-size="32" fill="#bde5ee">Ternary computing</text>
+<g font-size="27" text-anchor="middle" font-weight="bold">
+<text x="451" y="118" fill="#ffbc7e">−1</text>
+<text x="527" y="118" fill="#c3d3e3">0</text>
+<text x="603" y="118" fill="#5df3d1">+1</text>
+</g></g>
+<path d="M726 113L866 30 1006 147 866 230Z" fill="#42d8cf" opacity=".08"/>
+<path d="M813 160L866 30 1006 147Z" fill="#67ffe2" opacity=".13"/>
+<path d="M866,30L726,113" stroke="#6cf5da" stroke-width="3" fill="none"/>
+<path d="M866,30L813,160" stroke="#6cf5da" stroke-width="3" fill="none"/>
+<path d="M866,30L1006,147" stroke="#6cf5da" stroke-width="3" fill="none"/>
+<path d="M866,30L919,100" stroke="#9dbad1" stroke-dasharray="6 6" stroke-width="3" fill="none"/>
+<path d="M726,113L813,160" stroke="#6cf5da" stroke-width="3" fill="none"/>
+<path d="M813,160L1006,147" stroke="#6cf5da" stroke-width="3" fill="none"/>
+<path d="M1006,147L919,100" stroke="#9dbad1" stroke-dasharray="6 6" stroke-width="3" fill="none"/>
+<path d="M919,100L726,113" stroke="#9dbad1" stroke-dasharray="6 6" stroke-width="3" fill="none"/>
+<path d="M866,230L726,113" stroke="#6cf5da" stroke-width="3" fill="none"/>
+<path d="M866,230L813,160" stroke="#6cf5da" stroke-width="3" fill="none"/>
+<path d="M866,230L1006,147" stroke="#6cf5da" stroke-width="3" fill="none"/>
+<path d="M866,230L919,100" stroke="#9dbad1" stroke-dasharray="6 6" stroke-width="3" fill="none"/>
+<circle cx="866" cy="30" r="10" stroke="#112338" stroke-width="4" fill="#d9fff9"/>
+<circle cx="726" cy="113" r="10" stroke="#112338" stroke-width="4" fill="#d9fff9"/>
+<circle cx="813" cy="160" r="10" stroke="#112338" stroke-width="4" fill="#d9fff9"/>
+<circle cx="1006" cy="147" r="10" stroke="#112338" stroke-width="4" fill="#d9fff9"/>
+<circle cx="919" cy="100" r="10" stroke="#112338" stroke-width="4" fill="#ffbc7e"/>
+<circle cx="866" cy="230" r="10" stroke="#112338" stroke-width="4" fill="#d9fff9"/>
+</svg>

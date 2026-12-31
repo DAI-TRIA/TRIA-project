@@ -1,0 +1,8 @@
+{
+  "engine_archive_sha256": "9bbaec0995830682c7cbd584e101ee7d202302f6a38f319f7e13c37f03658810",
+  "source_sha256": "deb2479a8fc8745399f958b8a86e0e40ba8d3d99a53f9a67ac0bb41701428e72",
+  "engine_manifest_verified": true,
+  "successful_api_calls": 10,
+  "engine_source_distributed": false,
+  "png_rasterizer": "Inkscape"
+}

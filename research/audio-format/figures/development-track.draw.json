@@ -1,0 +1,554 @@
+{
+  "width": 1100,
+  "height": 705,
+  "background": "#ffffff",
+  "elements": [
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 46,
+      "text": "One original 16-second test: stored file sizes",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 32,
+      "text-anchor": "start",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 80,
+      "text": "48 kHz / stereo / PCM16; each stage is a selected measured candidate",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 45,
+      "y1": 97,
+      "x2": 1055,
+      "y2": 97,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "line",
+      "x1": 320.0,
+      "y1": 118,
+      "x2": 320.0,
+      "y2": 590,
+      "stroke": "#d4e2e6",
+      "stroke-width": 1
+    },
+    {
+      "tag": "text",
+      "x": 320.0,
+      "y": 619,
+      "text": "0",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 521.5625,
+      "y1": 118,
+      "x2": 521.5625,
+      "y2": 590,
+      "stroke": "#d4e2e6",
+      "stroke-width": 1
+    },
+    {
+      "tag": "text",
+      "x": 521.5625,
+      "y": 619,
+      "text": "1",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 723.125,
+      "y1": 118,
+      "x2": 723.125,
+      "y2": 590,
+      "stroke": "#d4e2e6",
+      "stroke-width": 1
+    },
+    {
+      "tag": "text",
+      "x": 723.125,
+      "y": 619,
+      "text": "2",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 924.6875,
+      "y1": 118,
+      "x2": 924.6875,
+      "y2": 590,
+      "stroke": "#d4e2e6",
+      "stroke-width": 1
+    },
+    {
+      "tag": "text",
+      "x": 924.6875,
+      "y": 619,
+      "text": "3",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 152,
+      "text": "Raw PCM",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 132,
+      "width": 619.2,
+      "height": 27,
+      "fill": "#a5b8c2",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 948.2,
+      "y": 152,
+      "text": "3.072",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 194,
+      "text": "Direct / class trials",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 174,
+      "width": 470.6226375,
+      "height": 27,
+      "fill": "#8063a1",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 799.6226375,
+      "y": 194,
+      "text": "2.335",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 236,
+      "text": "6-branch / ternary",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 216,
+      "width": 361.98286875,
+      "height": 27,
+      "fill": "#8063a1",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 690.9828687500001,
+      "y": 236,
+      "text": "1.796",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 278,
+      "text": "Integer branch",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 258,
+      "width": 342.26038125,
+      "height": 27,
+      "fill": "#167d8b",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 671.26038125,
+      "y": 278,
+      "text": "1.698",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 320,
+      "text": "3rd delta + Rice",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 300,
+      "width": 298.61161875,
+      "height": 27,
+      "fill": "#167d8b",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 627.6116187499999,
+      "y": 320,
+      "text": "1.481",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 362,
+      "text": "Spatial gain anchor",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 342,
+      "width": 294.583996875,
+      "height": 27,
+      "fill": "#167d8b",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 623.583996875,
+      "y": 362,
+      "text": "1.462",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 404,
+      "text": "3-axis adaptive Rice",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 384,
+      "width": 275.345259375,
+      "height": 27,
+      "fill": "#167d8b",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 604.3452593750001,
+      "y": 404,
+      "text": "1.366",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 446,
+      "text": "Central fixed",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 426,
+      "width": 270.77503125,
+      "height": 27,
+      "fill": "#167d8b",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 599.77503125,
+      "y": 446,
+      "text": "1.343",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 488,
+      "text": "Central reselect",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 468,
+      "width": 270.4414453125,
+      "height": 27,
+      "fill": "#167d8b",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 599.4414453125,
+      "y": 488,
+      "text": "1.342",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 530,
+      "text": "Periodic central",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 510,
+      "width": 267.735065625,
+      "height": 27,
+      "fill": "#167d8b",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 596.7350656250001,
+      "y": 530,
+      "text": "1.328",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 305,
+      "y": 572,
+      "text": "FLAC level 8",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 21,
+      "text-anchor": "end",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "rect",
+      "x": 320,
+      "y": 552,
+      "width": 276.7967109375,
+      "height": 27,
+      "fill": "#ba623f",
+      "rx": 3
+    },
+    {
+      "tag": "text",
+      "x": 605.7967109374999,
+      "y": 572,
+      "text": "1.373",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#193448"
+    },
+    {
+      "tag": "line",
+      "x1": 541.43736875,
+      "y1": 119,
+      "x2": 541.43736875,
+      "y2": 590,
+      "stroke": "#26785f",
+      "stroke-width": 2.4,
+      "stroke-dasharray": "6 5"
+    },
+    {
+      "tag": "text",
+      "x": 551.43736875,
+      "y": 109,
+      "text": "20% goal vs FLAC: 1.099 MB",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 17,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#26785f"
+    },
+    {
+      "tag": "text",
+      "x": 642.5,
+      "y": 648,
+      "text": "Decimal MB (1,000,000 bytes)",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 20,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 682,
+      "text": "Purple: ternary candidates. Changes combine factors; not a controlled ablation.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 18,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    }
+  ],
+  "data": {
+    "stages_bytes": [
+      [
+        "Raw PCM",
+        3072000
+      ],
+      [
+        "Direct / class trials",
+        2334872
+      ],
+      [
+        "6-branch / ternary",
+        1795884
+      ],
+      [
+        "Integer branch",
+        1698036
+      ],
+      [
+        "3rd delta + Rice",
+        1481484
+      ],
+      [
+        "Spatial gain anchor",
+        1461502
+      ],
+      [
+        "3-axis adaptive Rice",
+        1366054
+      ],
+      [
+        "Central fixed",
+        1343380
+      ],
+      [
+        "Central reselect",
+        1341725
+      ],
+      [
+        "Periodic central",
+        1328298
+      ],
+      [
+        "FLAC level 8",
+        1373255
+      ]
+    ],
+    "basis": "original development material, total container sizes except raw PCM",
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "8b4a5a07e4c1beff4c08dda37be8b03a6a107446cbd20533f0db03f09eb4f1a0",
+    "png_sha256": "91616f6aea8b27ba22e573e01bab65e0b76086baa117a9d92ee72acf3e6a0f27"
+  }
+}

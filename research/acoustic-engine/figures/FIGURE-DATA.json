@@ -1,0 +1,123 @@
+{
+  "p7-architecture": {
+    "kind": "schematic",
+    "roles": [
+      "excitation",
+      "delay/interpolation",
+      "resonance/filter",
+      "coupling/scattering",
+      "nonlinear contact",
+      "observation/mix"
+    ],
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "969273889ed56a3f02bc5f134085e7c48dce928eca4974c19b948750c34f3d0c",
+    "png_sha256": "6d059be103871a1a94e5854791f4c9f84351cd59d802795f163913bcbd994235"
+  },
+  "rom-storage": {
+    "bytes": [
+      8400,
+      4200,
+      4264
+    ],
+    "items": 175,
+    "record_widths_B": [
+      48,
+      24
+    ],
+    "header_B": 64,
+    "optional_overlay_B": 314,
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "4177f520b899191b891524dc8d9bbb58a927e9d377609dd8822d5d1317802bf6",
+    "png_sha256": "b8a2211e9f40dd225ea40c135b746025d102a510920cb35cb7dc68de42f6aaff"
+  },
+  "prediction-snr": {
+    "rows": [
+      [
+        "3-beat ternary",
+        248438,
+        34.45
+      ],
+      [
+        "Matched binary",
+        248438,
+        35.76
+      ],
+      [
+        "5-beat ternary",
+        392978,
+        53.77
+      ],
+      [
+        "Matched binary",
+        392978,
+        55.69
+      ],
+      [
+        "Wrong 3-beat history",
+        248438,
+        22.88
+      ],
+      [
+        "Common-base 3-beat",
+        248438,
+        34.45
+      ],
+      [
+        "Common-base 5-beat",
+        392978,
+        53.67
+      ]
+    ],
+    "source_PCM_B": 692332,
+    "sample_count": 68,
+    "basis": "0.1 archived single-note evaluation; medians",
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "932dc1445c7ca883eddc5b4c8777de3bd8c9ab31179c08f2e6cf49ebee3d5934",
+    "png_sha256": "023efa4aba1f22114c43813a288b5441567bc77c5c044fcf5fcd99d1993ec26c"
+  },
+  "deadline-performance": {
+    "conditions": [
+      [
+        16,
+        519.6,
+        0
+      ],
+      [
+        32,
+        1163.2,
+        0
+      ],
+      [
+        64,
+        2613.2,
+        1
+      ],
+      [
+        128,
+        3646.1,
+        5
+      ],
+      [
+        256,
+        8126.4,
+        79
+      ],
+      [
+        512,
+        8715.2,
+        100
+      ]
+    ],
+    "labels": [
+      "voices",
+      "new_p99_us",
+      "new_deadline_misses_per_100"
+    ],
+    "sample_rate": 48000,
+    "frames": 128,
+    "deadline_us": 2666.6666666666665,
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "879058619a870cf9e08847ba0eb99e18bfb03da340ca12dcbf25cc5ebf046d47",
+    "png_sha256": "08dabf24eb642bd77f1ff7dd1867b5aef7dfb957dce33b24e0b7219a9bc1b265"
+  }
+}

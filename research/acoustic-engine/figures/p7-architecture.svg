@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="602" viewBox="0 0 1100 602">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="45" y="46" font-family="DejaVu Sans, sans-serif" font-size="32" text-anchor="start" font-weight="bold" fill="#193448">Universal Acoustic Engine: P7 architecture</text>
+  <text x="45" y="80" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#4d6574">Three input paths; one block-based audio output and independent control</text>
+  <line x1="45" y1="97" x2="1055" y2="97" stroke="#d4e2e6" stroke-width="2"/>
+  <rect x="45" y="125" width="310" height="82" fill="#edf4f6" rx="10"/>
+  <text x="200.0" y="156" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">A: recorded audio</text>
+  <text x="200.0" y="183" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">residual decoder</text>
+  <rect x="395" y="125" width="310" height="82" fill="#edf4f6" rx="10"/>
+  <text x="550.0" y="156" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">B: timbre recipe</text>
+  <text x="550.0" y="183" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">partial tones / envelopes</text>
+  <rect x="745" y="125" width="310" height="82" fill="#edf4f6" rx="10"/>
+  <text x="900.0" y="156" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">C: physical synthesis</text>
+  <text x="900.0" y="183" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">excitation + model state</text>
+  <line x1="200" y1="207" x2="200" y2="275" stroke="#193448" stroke-width="2.2"/>
+  <line x1="200" y1="275" x2="194.4586498935022" y2="264.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <line x1="200" y1="275" x2="205.5413501064978" y2="264.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <line x1="550" y1="207" x2="550" y2="275" stroke="#193448" stroke-width="2.2"/>
+  <line x1="550" y1="275" x2="544.4586498935022" y2="264.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <line x1="550" y1="275" x2="555.5413501064978" y2="264.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <line x1="900" y1="207" x2="900" y2="275" stroke="#193448" stroke-width="2.2"/>
+  <line x1="900" y1="275" x2="894.4586498935022" y2="264.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <line x1="900" y1="275" x2="905.5413501064978" y2="264.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <rect x="45" y="275" width="1010" height="90" fill="#edf4f6" rx="10"/>
+  <text x="550.0" y="306" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">Shared sample-block engine</text>
+  <text x="550.0" y="333" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">coefficient expansion, delay, resonators, state, mixing and output</text>
+  <line x1="550" y1="365" x2="550" y2="410" stroke="#193448" stroke-width="2.2"/>
+  <line x1="550" y1="410" x2="544.4586498935022" y2="399.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <line x1="550" y1="410" x2="555.5413501064978" y2="399.3560609266486" stroke="#193448" stroke-width="2.2"/>
+  <rect x="330" y="410" width="440" height="85" fill="#edf4f6" rx="10"/>
+  <text x="550.0" y="441" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">Audio / MIDI interfaces</text>
+  <text x="550.0" y="468" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">offline output and validation</text>
+  <rect x="45" y="410" width="250" height="85" fill="#edf4f6" rx="10"/>
+  <text x="170.0" y="441" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">Compute</text>
+  <text x="170.0" y="468" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">setup and checks</text>
+  <line x1="295" y1="452" x2="330" y2="452" stroke="#193448" stroke-width="2.2"/>
+  <line x1="330" y1="452" x2="319.3560609266486" y2="457.5413501064978" stroke="#193448" stroke-width="2.2"/>
+  <line x1="330" y1="452" x2="319.3560609266486" y2="446.4586498935022" stroke="#193448" stroke-width="2.2"/>
+  <rect x="805" y="410" width="250" height="85" fill="#edf4f6" rx="10"/>
+  <text x="930.0" y="441" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" font-weight="bold" fill="#193448">Skill / memory</text>
+  <text x="930.0" y="468" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#4d6574">control and ROM</text>
+  <line x1="805" y1="452" x2="770" y2="452" stroke="#193448" stroke-width="2.2"/>
+  <line x1="770" y1="452" x2="780.6439390733514" y2="446.4586498935022" stroke="#193448" stroke-width="2.2"/>
+  <line x1="770" y1="452" x2="780.6439390733514" y2="457.5413501064978" stroke="#193448" stroke-width="2.2"/>
+  <text x="45" y="540" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#4d6574">Audio blocks retain their own state; do not invoke inter-process computation per sample.</text>
+  <text x="45" y="570" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#4d6574">Isolated software integration, not verified real-time device playback.</text>
+</svg>

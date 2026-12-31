@@ -1,0 +1,453 @@
+{
+  "width": 1100,
+  "height": 602,
+  "background": "#ffffff",
+  "elements": [
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 46,
+      "text": "Universal Acoustic Engine: P7 architecture",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 32,
+      "text-anchor": "start",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 80,
+      "text": "Three input paths; one block-based audio output and independent control",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 45,
+      "y1": 97,
+      "x2": 1055,
+      "y2": 97,
+      "stroke": "#d4e2e6",
+      "stroke-width": 2
+    },
+    {
+      "tag": "rect",
+      "x": 45,
+      "y": 125,
+      "width": 310,
+      "height": 82,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 200.0,
+      "y": 156,
+      "text": "A: recorded audio",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 200.0,
+      "y": 183,
+      "text": "residual decoder",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "rect",
+      "x": 395,
+      "y": 125,
+      "width": 310,
+      "height": 82,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 550.0,
+      "y": 156,
+      "text": "B: timbre recipe",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 550.0,
+      "y": 183,
+      "text": "partial tones / envelopes",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "rect",
+      "x": 745,
+      "y": 125,
+      "width": 310,
+      "height": 82,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 900.0,
+      "y": 156,
+      "text": "C: physical synthesis",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 900.0,
+      "y": 183,
+      "text": "excitation + model state",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 200,
+      "y1": 207,
+      "x2": 200,
+      "y2": 275,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 200,
+      "y1": 275,
+      "x2": 194.4586498935022,
+      "y2": 264.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 200,
+      "y1": 275,
+      "x2": 205.5413501064978,
+      "y2": 264.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 550,
+      "y1": 207,
+      "x2": 550,
+      "y2": 275,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 550,
+      "y1": 275,
+      "x2": 544.4586498935022,
+      "y2": 264.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 550,
+      "y1": 275,
+      "x2": 555.5413501064978,
+      "y2": 264.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 900,
+      "y1": 207,
+      "x2": 900,
+      "y2": 275,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 900,
+      "y1": 275,
+      "x2": 894.4586498935022,
+      "y2": 264.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 900,
+      "y1": 275,
+      "x2": 905.5413501064978,
+      "y2": 264.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "rect",
+      "x": 45,
+      "y": 275,
+      "width": 1010,
+      "height": 90,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 550.0,
+      "y": 306,
+      "text": "Shared sample-block engine",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 550.0,
+      "y": 333,
+      "text": "coefficient expansion, delay, resonators, state, mixing and output",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 550,
+      "y1": 365,
+      "x2": 550,
+      "y2": 410,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 550,
+      "y1": 410,
+      "x2": 544.4586498935022,
+      "y2": 399.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 550,
+      "y1": 410,
+      "x2": 555.5413501064978,
+      "y2": 399.3560609266486,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "rect",
+      "x": 330,
+      "y": 410,
+      "width": 440,
+      "height": 85,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 550.0,
+      "y": 441,
+      "text": "Audio / MIDI interfaces",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 550.0,
+      "y": 468,
+      "text": "offline output and validation",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "rect",
+      "x": 45,
+      "y": 410,
+      "width": 250,
+      "height": 85,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 170.0,
+      "y": 441,
+      "text": "Compute",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 170.0,
+      "y": 468,
+      "text": "setup and checks",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 295,
+      "y1": 452,
+      "x2": 330,
+      "y2": 452,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 330,
+      "y1": 452,
+      "x2": 319.3560609266486,
+      "y2": 457.5413501064978,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 330,
+      "y1": 452,
+      "x2": 319.3560609266486,
+      "y2": 446.4586498935022,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "rect",
+      "x": 805,
+      "y": 410,
+      "width": 250,
+      "height": 85,
+      "fill": "#edf4f6",
+      "rx": 10
+    },
+    {
+      "tag": "text",
+      "x": 930.0,
+      "y": 441,
+      "text": "Skill / memory",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 22,
+      "text-anchor": "middle",
+      "font-weight": "bold",
+      "fill": "#193448"
+    },
+    {
+      "tag": "text",
+      "x": 930.0,
+      "y": 468,
+      "text": "control and ROM",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "middle",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "line",
+      "x1": 805,
+      "y1": 452,
+      "x2": 770,
+      "y2": 452,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 770,
+      "y1": 452,
+      "x2": 780.6439390733514,
+      "y2": 446.4586498935022,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "line",
+      "x1": 770,
+      "y1": 452,
+      "x2": 780.6439390733514,
+      "y2": 457.5413501064978,
+      "stroke": "#193448",
+      "stroke-width": 2.2
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 540,
+      "text": "Audio blocks retain their own state; do not invoke inter-process computation per sample.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    },
+    {
+      "tag": "text",
+      "x": 45,
+      "y": 570,
+      "text": "Isolated software integration, not verified real-time device playback.",
+      "font-family": "DejaVu Sans, sans-serif",
+      "font-size": 19,
+      "text-anchor": "start",
+      "font-weight": "normal",
+      "fill": "#4d6574"
+    }
+  ],
+  "data": {
+    "kind": "schematic",
+    "roles": [
+      "excitation",
+      "delay/interpolation",
+      "resonance/filter",
+      "coupling/scattering",
+      "nonlinear contact",
+      "observation/mix"
+    ],
+    "renderer": "TRIA Image & Draw Engine 0.1 SVG API; Inkscape rasterization",
+    "svg_sha256": "969273889ed56a3f02bc5f134085e7c48dce928eca4974c19b948750c34f3d0c",
+    "png_sha256": "6d059be103871a1a94e5854791f4c9f84351cd59d802795f163913bcbd994235"
+  }
+}

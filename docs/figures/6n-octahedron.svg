@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="45" y="48" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" text-anchor="start" fill="#15283c">6N: octahedral connection unit</text>
+  <text x="45" y="80" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="normal" text-anchor="start" fill="#476174">Six N6 comparators; mathematical 2D projection of a 3D graph</text>
+  <line x1="45" y1="96" x2="955" y2="96" stroke="#dce6ec" stroke-width="2"/>
+  <line x1="490" y1="300" x2="350" y2="380" stroke="#18778a" stroke-width="3"/>
+  <line x1="490" y1="300" x2="280" y2="220" stroke="#476174" stroke-width="3" stroke-dasharray="9 7"/>
+  <line x1="490" y1="300" x2="315" y2="130" stroke="#18778a" stroke-width="3"/>
+  <line x1="490" y1="300" x2="315" y2="470" stroke="#18778a" stroke-width="3"/>
+  <line x1="140" y1="300" x2="350" y2="380" stroke="#18778a" stroke-width="3"/>
+  <line x1="140" y1="300" x2="280" y2="220" stroke="#476174" stroke-width="3" stroke-dasharray="9 7"/>
+  <line x1="140" y1="300" x2="315" y2="130" stroke="#18778a" stroke-width="3"/>
+  <line x1="140" y1="300" x2="315" y2="470" stroke="#18778a" stroke-width="3"/>
+  <line x1="350" y1="380" x2="315" y2="130" stroke="#18778a" stroke-width="3"/>
+  <line x1="350" y1="380" x2="315" y2="470" stroke="#18778a" stroke-width="3"/>
+  <line x1="280" y1="220" x2="315" y2="130" stroke="#476174" stroke-width="3" stroke-dasharray="9 7"/>
+  <line x1="280" y1="220" x2="315" y2="470" stroke="#476174" stroke-width="3" stroke-dasharray="9 7"/>
+  <circle cx="490" cy="300" r="25" fill="#ffffff" stroke="#18778a" stroke-width="3"/>
+  <text x="490" y="306" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#15283c">X+</text>
+  <circle cx="140" cy="300" r="25" fill="#ffffff" stroke="#18778a" stroke-width="3"/>
+  <text x="140" y="306" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#15283c">X-</text>
+  <circle cx="350" cy="380" r="25" fill="#ffffff" stroke="#18778a" stroke-width="3"/>
+  <text x="350" y="386" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#15283c">Y+</text>
+  <circle cx="280" cy="220" r="25" fill="#ffffff" stroke="#18778a" stroke-width="3"/>
+  <text x="280" y="226" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#15283c">Y-</text>
+  <circle cx="315" cy="130" r="25" fill="#ffffff" stroke="#18778a" stroke-width="3"/>
+  <text x="315" y="136" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#15283c">Z+</text>
+  <circle cx="315" cy="470" r="25" fill="#ffffff" stroke="#18778a" stroke-width="3"/>
+  <text x="315" y="476" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#15283c">Z-</text>
+  <text x="315" y="526" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" text-anchor="middle" fill="#15283c">Each vertex: one N6</text>
+  <rect x="650" y="135" width="300" height="365" fill="#edf4f6" rx="12"/>
+  <text x="675" y="175" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="bold" text-anchor="start" fill="#15283c">N6 settings</text>
+  <text x="675" y="211" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="normal" text-anchor="start" fill="#476174">Four ternary coefficients</text>
+  <rect x="674" y="232" width="55" height="48" fill="#ffffff" stroke="#dce6ec" stroke-width="1.5" rx="5"/>
+  <text x="701.5" y="264" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#15283c">wE</text>
+  <rect x="739" y="232" width="55" height="48" fill="#ffffff" stroke="#dce6ec" stroke-width="1.5" rx="5"/>
+  <text x="766.5" y="264" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#15283c">wD</text>
+  <rect x="804" y="232" width="55" height="48" fill="#ffffff" stroke="#dce6ec" stroke-width="1.5" rx="5"/>
+  <text x="831.5" y="264" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#15283c">wM</text>
+  <rect x="869" y="232" width="55" height="48" fill="#ffffff" stroke="#dce6ec" stroke-width="1.5" rx="5"/>
+  <text x="896.5" y="264" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#15283c">wC</text>
+  <text x="675" y="306" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="normal" text-anchor="start" fill="#15283c">Each: -1, 0, +1</text>
+  <text x="675" y="351" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" text-anchor="start" fill="#18778a">6 x 4 = 24 trits</text>
+  <text x="675" y="391" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" text-anchor="start" fill="#15283c">12 undirected edges</text>
+  <text x="675" y="430" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="normal" text-anchor="start" fill="#15283c">4 neighbors per vertex</text>
+  <text x="45" y="558" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#476174">Dashed lines also denote edges. No edge joins opposite vertices.</text>
+</svg>

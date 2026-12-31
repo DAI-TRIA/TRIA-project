@@ -1,0 +1,2 @@
+883e010a26e080b930bd8c56cea75e45431cc081371a1ae1e2e50c1e1ffea9f3  TRIA-Formal-Research-v1.7-Public-Scope-DAI0654-TRIA-Apache-2.0.zip
+e500db36c72d4426d420c77b0e7a0b1b2235495d036b48826c772dc738a885fb  Vault-Harness-Formal-Research-v2.4-DAI0654-TRIA-Precursor-Only-Apache-2.0.zip

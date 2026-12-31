@@ -1,0 +1,6 @@
+/target/
+/tria_compute
+/tria_compute.exe
+*.png
+*.svg
+*.wav

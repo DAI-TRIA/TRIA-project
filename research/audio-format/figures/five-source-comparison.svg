@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="584" viewBox="0 0 1100 584">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="45" y="46" font-family="DejaVu Sans, sans-serif" font-size="32" text-anchor="start" font-weight="bold" fill="#193448">Same five sources: relative to FLAC level 8</text>
+  <text x="45" y="80" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#4d6574">Full file bytes; negative is smaller, positive is larger</text>
+  <line x1="45" y1="97" x2="1055" y2="97" stroke="#d4e2e6" stroke-width="2"/>
+  <line x1="392.3076923076923" y1="138" x2="392.3076923076923" y2="498" stroke="#d4e2e6" stroke-width="1"/>
+  <text x="392.3076923076923" y="526" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#4d6574">-12%</text>
+  <line x1="486.9230769230769" y1="138" x2="486.9230769230769" y2="498" stroke="#d4e2e6" stroke-width="1"/>
+  <text x="486.9230769230769" y="526" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#4d6574">-8%</text>
+  <line x1="581.5384615384615" y1="138" x2="581.5384615384615" y2="498" stroke="#d4e2e6" stroke-width="1"/>
+  <text x="581.5384615384615" y="526" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#4d6574">-4%</text>
+  <line x1="676.1538461538462" y1="138" x2="676.1538461538462" y2="498" stroke="#193448" stroke-width="2"/>
+  <text x="676.1538461538462" y="526" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#4d6574">+0%</text>
+  <line x1="770.7692307692307" y1="138" x2="770.7692307692307" y2="498" stroke="#d4e2e6" stroke-width="1"/>
+  <text x="770.7692307692307" y="526" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#4d6574">+4%</text>
+  <line x1="865.3846153846154" y1="138" x2="865.3846153846154" y2="498" stroke="#d4e2e6" stroke-width="1"/>
+  <text x="865.3846153846154" y="526" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#4d6574">+8%</text>
+  <line x1="960.0" y1="138" x2="960.0" y2="498" stroke="#d4e2e6" stroke-width="1"/>
+  <text x="960.0" y="526" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#4d6574">+12%</text>
+  <text x="330" y="182" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="end" font-weight="normal" fill="#193448">Original</text>
+  <rect x="624.6951837898894" y="148" width="51.45866236395682" height="21" fill="#8aabb9" rx="2"/>
+  <text x="616.6951837898894" y="165" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="end" font-weight="normal" fill="#193448">-2.18%</text>
+  <rect x="598.7169563163095" y="175" width="77.43688983753668" height="21" fill="#167d8b" rx="2"/>
+  <text x="590.7169563163095" y="192" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="end" font-weight="normal" fill="#193448">-3.27%</text>
+  <text x="330" y="252" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="end" font-weight="normal" fill="#193448">Sparse</text>
+  <rect x="676.1538461538462" y="218" width="122.16419342285019" height="21" fill="#8aabb9" rx="2"/>
+  <text x="806.3180395766964" y="235" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#193448">+5.16%</text>
+  <rect x="658.9055964007254" y="245" width="17.24824975312083" height="21" fill="#167d8b" rx="2"/>
+  <text x="650.9055964007254" y="262" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="end" font-weight="normal" fill="#193448">-0.73%</text>
+  <text x="330" y="322" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="end" font-weight="normal" fill="#193448">Dense</text>
+  <rect x="676.1538461538462" y="288" width="15.741103512542509" height="21" fill="#8aabb9" rx="2"/>
+  <text x="699.8949496663887" y="305" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#193448">+0.67%</text>
+  <rect x="676.1538461538462" y="315" width="6.077478020847138" height="21" fill="#167d8b" rx="2"/>
+  <text x="690.2313241746933" y="332" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#193448">+0.26%</text>
+  <text x="330" y="392" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="end" font-weight="normal" fill="#193448">Transient</text>
+  <rect x="396.4904935038228" y="358" width="279.6633526500234" height="21" fill="#8aabb9" rx="2"/>
+  <text x="406.4904935038228" y="375" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#193448">-11.82%</text>
+  <rect x="395.1438469821124" y="385" width="281.0099991717338" height="21" fill="#167d8b" rx="2"/>
+  <text x="405.1438469821124" y="402" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#ffffff">-11.88%</text>
+  <text x="330" y="462" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="end" font-weight="normal" fill="#193448">Delay diagnostic</text>
+  <rect x="676.1538461538462" y="428" width="223.5501086237839" height="21" fill="#8aabb9" rx="2"/>
+  <text x="907.7039547776301" y="445" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#193448">+9.45%</text>
+  <rect x="676.1538461538462" y="455" width="137.852300717135" height="21" fill="#167d8b" rx="2"/>
+  <text x="822.0061468709812" y="472" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#193448">+5.83%</text>
+  <rect x="65" y="112" width="27" height="17" fill="#8aabb9"/>
+  <text x="101" y="128" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#193448">Frozen central</text>
+  <rect x="325" y="112" width="27" height="17" fill="#167d8b"/>
+  <text x="361" y="128" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#193448">Later post-hoc minimum</text>
+  <text x="45" y="561" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#4d6574">Totals: frozen -1.47%, later selected -2.85%. The 20% reduction goal is outside this axis.</text>
+</svg>

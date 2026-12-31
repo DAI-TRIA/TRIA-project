@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "compute_target": "TRIA-Compute-RS-0.3.2",
+  "macro_count": 12,
+  "step_record_count": 37,
+  "bin_bytes": 312,
+  "crc32": "703ba534",
+  "sha256": "06b0c75aa1379bf589842082e345e4be11afcf7ce25531a94a8de06d24a3b8a4",
+  "macros": [
+    {
+      "macro_skill_id": 201,
+      "macro_op": "macro.exact_expression_check",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "evaluate",
+          "op": "calc.expr_exact",
+          "primitive_skill_id": 101
+        },
+        {
+          "step_index": 1,
+          "step_id": "expand",
+          "op": "calc.rat_decimal",
+          "primitive_skill_id": 104
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 202,
+      "macro_op": "macro.interval_tolerance_check",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "tolerance",
+          "op": "calc.tolerance_eval",
+          "primitive_skill_id": 106
+        },
+        {
+          "step_index": 1,
+          "step_id": "interval",
+          "op": "calc.interval_arith",
+          "primitive_skill_id": 105
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 203,
+      "macro_op": "macro.unit_checked_calculation",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "convert",
+          "op": "calc.unit_convert",
+          "primitive_skill_id": 107
+        },
+        {
+          "step_index": 1,
+          "step_id": "calculate",
+          "op": "calc.expr_float",
+          "primitive_skill_id": 102
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 204,
+      "macro_op": "macro.n6_full_audit",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "table",
+          "op": "calc.n6_truth_table",
+          "primitive_skill_id": 109
+        },
+        {
+          "step_index": 1,
+          "step_id": "bases",
+          "op": "calc.n6_complete_bases",
+          "primitive_skill_id": 110
+        },
+        {
+          "step_index": 2,
+          "step_id": "circuit",
+          "op": "calc.n6_circuit",
+          "primitive_skill_id": 111
+        },
+        {
+          "step_index": 3,
+          "step_id": "schematic",
+          "op": "draw.n6_circuit_svg",
+          "primitive_skill_id": 134
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 205,
+      "macro_op": "macro.number_theory_audit",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "factors",
+          "op": "calc.prime_factors",
+          "primitive_skill_id": 113
+        },
+        {
+          "step_index": 1,
+          "step_id": "prime",
+          "op": "calc.is_prime",
+          "primitive_skill_id": 114
+        },
+        {
+          "step_index": 2,
+          "step_id": "gcd_lcm",
+          "op": "calc.gcd_lcm",
+          "primitive_skill_id": 112
+        },
+        {
+          "step_index": 3,
+          "step_id": "mod_pow",
+          "op": "calc.mod_pow",
+          "primitive_skill_id": 115
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 206,
+      "macro_op": "macro.exact_linear_system",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "determinant",
+          "op": "calc.mat_det_exact",
+          "primitive_skill_id": 119
+        },
+        {
+          "step_index": 1,
+          "step_id": "solve",
+          "op": "calc.mat_solve_exact",
+          "primitive_skill_id": 120
+        },
+        {
+          "step_index": 2,
+          "step_id": "multiply",
+          "op": "calc.mat_mul_exact",
+          "primitive_skill_id": 118
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 207,
+      "macro_op": "macro.statistics_report",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "summary",
+          "op": "calc.stats_summary",
+          "primitive_skill_id": 121
+        },
+        {
+          "step_index": 1,
+          "step_id": "regression",
+          "op": "calc.linear_regression",
+          "primitive_skill_id": 122
+        },
+        {
+          "step_index": 2,
+          "step_id": "plot",
+          "op": "draw.plot_svg",
+          "primitive_skill_id": 132
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 208,
+      "macro_op": "macro.circuit_design_check",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "ohm",
+          "op": "calc.ohm_power",
+          "primitive_skill_id": 123
+        },
+        {
+          "step_index": 1,
+          "step_id": "parallel",
+          "op": "calc.resistors_parallel",
+          "primitive_skill_id": 124
+        },
+        {
+          "step_index": 2,
+          "step_id": "divider",
+          "op": "calc.voltage_divider",
+          "primitive_skill_id": 125
+        },
+        {
+          "step_index": 3,
+          "step_id": "rc",
+          "op": "calc.rc_filter",
+          "primitive_skill_id": 126
+        },
+        {
+          "step_index": 4,
+          "step_id": "db",
+          "op": "calc.db_convert",
+          "primitive_skill_id": 127
+        },
+        {
+          "step_index": 5,
+          "step_id": "triode",
+          "op": "calc.triode_gain",
+          "primitive_skill_id": 128
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 209,
+      "macro_op": "macro.calendar_plan",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "diff",
+          "op": "calc.date_diff",
+          "primitive_skill_id": 129
+        },
+        {
+          "step_index": 1,
+          "step_id": "add",
+          "op": "calc.date_add",
+          "primitive_skill_id": 130
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 210,
+      "macro_op": "macro.plot_and_render",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "evaluate",
+          "op": "calc.expr_float",
+          "primitive_skill_id": 102
+        },
+        {
+          "step_index": 1,
+          "step_id": "plot",
+          "op": "draw.plot_png",
+          "primitive_skill_id": 133
+        },
+        {
+          "step_index": 2,
+          "step_id": "canvas",
+          "op": "draw.canvas_png",
+          "primitive_skill_id": 131
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 211,
+      "macro_op": "macro.audio_synth_verify",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "info",
+          "op": "audio.info",
+          "primitive_skill_id": 135
+        },
+        {
+          "step_index": 1,
+          "step_id": "synth",
+          "op": "audio.synth_graph",
+          "primitive_skill_id": 136
+        },
+        {
+          "step_index": 2,
+          "step_id": "analyze",
+          "op": "audio.analyze",
+          "primitive_skill_id": 139
+        }
+      ]
+    },
+    {
+      "macro_skill_id": 212,
+      "macro_op": "macro.score_render_verify",
+      "steps": [
+        {
+          "step_index": 0,
+          "step_id": "info",
+          "op": "audio.info",
+          "primitive_skill_id": 135
+        },
+        {
+          "step_index": 1,
+          "step_id": "render",
+          "op": "audio.render_score",
+          "primitive_skill_id": 137
+        },
+        {
+          "step_index": 2,
+          "step_id": "analyze",
+          "op": "audio.analyze",
+          "primitive_skill_id": 139
+        }
+      ]
+    }
+  ]
+}
