@@ -1,5 +1,8 @@
 # Research materials and reproduction / 研究資材と再現手順
 
+Current author pen name / 現在の著者筆名: **DAI-TRIA** (formerly DAI0654-TRIA / 旧筆名 DAI0654-TRIA). This identity-only revision changes current author display and citation metadata, not research results, copyright ownership, original research dates, or license terms. Historical notices, frozen materials and archive filenames retain the former identifier for attribution and link compatibility. / 本改訂は著者表示・引用情報のみを変更し、研究結果、著作権の帰属、研究当時の日付及び許諾条件を変更しません。歴史的な通知、凍結資材及びZIPのファイル名は帰属確認とリンク互換性のため旧識別子を保持します。
+
+
 [English](#english) | [日本語](#日本語) | [Project home / プロジェクト](../README.md)
 
 ## English
