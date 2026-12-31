@@ -1,6 +1,6 @@
 path	bytes	sha256
 LICENSE	11357	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
-README.md	37271	76f4f46949b260eb586fe2116cded7e5ddcde9bd61fe5d0746cb8485c5e2b273
+README.md	38912	4870980833faa3cd0a607a27c882a63f76804761f3c1a1b92a3a03f79b636627
 compute/tria-compute-rs/.gitignore	59	25c75acbbd4034af3e07b6fe5fedc6c03b6f368f54e3be7b5208e6feaf998869
 compute/tria-compute-rs/Cargo.toml	432	95f1fe2a2842c152739b4ea13617d140ef12ec9c2d5d9bef712003ff0fdc9461
 compute/tria-compute-rs/LICENSE	11259	08a108006957cab76b7dce5cc074d43327ef30fc16dec4e7fab2e8cd060063ee
@@ -100,3 +100,16 @@ research/audio-format/figures/playback-bridge.svg	4450	d816a20213e829cec6afe70ab
 research/audio-format/original_16s.csv	2886	e5930bcf41256e2384272b10b46d244fdef21d421715a96a4ffc855faf240824
 research/audio-format/results.csv	1141	0008c3224f6acfbe9bd7df9564ec1d45b49deb5e4837a14cf94e466c0a5537ec
 research/audio-format/secondary_exact_four_signals.csv	221	00ac07b7bc2ae2c830e47d59eb667979d0397adde0547a48793a2b01383aa342
+research/n6-6n/README.md	10259	3fbf5a969dff912de373252ae25b457d6212b58c619ef15e4aebee4cf83e5141
+research/n6-6n/SHA256SUMS.txt	1209	cd7cf566b7e5713f14a6337c3ecab1433b7aa423f4298786a32a7217d23f8c6b
+research/n6-6n/TRIA-6N-r1-PAPER-EN.pdf	321482	378999e01460eb460b6c5dfc816f6fe5258e94bb3865f593e2f9beb213d3b108
+research/n6-6n/TRIA-6N-r1-PAPER-JA.pdf	1457804	3854e7a39240bb73abcacd248094edd70324d024e62da2b5c8ddc3eb0947a5bf
+research/n6-6n/TRIA-6N-r1-SPEC-EN.pdf	285054	64f32e416eb0f4a0b15f17ae9576cc8512bced0bd14424000b5bccee37f1a213
+research/n6-6n/TRIA-6N-r1-SPEC-JA.pdf	1311093	744e21d27f33def6fba85e29dd17a5293c60cdb8cf5f16d0d542e0161a1bcfbf
+research/n6-6n/TRIA-N6-6N-Expressivity-PAPER-EN.pdf	671809	c9498079c961e012164bad5529c46bb6d3018cee1237c6759d584472bef42395
+research/n6-6n/TRIA-N6-6N-Expressivity-PAPER-JA.pdf	1574160	47cba6f302d47241c7febc8258e07848a959685300a0f3f1d41eeb3505546c84
+research/n6-6n/TRIA-N6-6N-Integrated-Formal-Preprint-v1.0-Review-Candidate-DAI-TRIA.zip	9494216	611acfcef260483c85cc1702a30f88aa8a9cbac1d8d78a482d79abca24ede8b7
+research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-EN.pdf	2405413	bbdfbc2ce6ddb970842bbee70b7075b7d18b5d913613164358002ed4b37656cb
+research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-JA.pdf	3338641	3e253a69b9cc34fc2b7ab5748ff1e2793fecb864893007b320be80df5f7c485d
+research/n6-6n/TRIA-SharedMix-Addendum-r1-PAPER-EN.pdf	445517	f6feb5c6809db29ad994ff0a2cbe6e3f5594a546cea3fd88a80e18c679e8d12d
+research/n6-6n/TRIA-SharedMix-Addendum-r1-PAPER-JA.pdf	1459226	1f0a8fdecdca5ebfacff84800163e1233e28a76d098a0cb7ff87f46ad90de2d0

@@ -5,6 +5,7 @@
 <p align="center">
   <a href="#english">English</a> · <a href="#日本語">日本語</a> ·
   <a href="compute/tria-compute-rs/README.md">Compute RS</a> ·
+  <a href="research/n6-6n/README.md">N6 / 6N research</a> ·
   <a href="#operation-catalog">39 operations / 全操作</a> ·
   <a href="LICENSE">Apache 2.0</a>
 </p>
@@ -51,14 +52,15 @@ The repository includes the standalone compute unit and research materials. The 
 
 | Topic / テーマ | Result / 研究結果 |
 | --- | --- |
-| [N6 → 6N](docs/figures/6n-octahedron.svg) | **81 functions · 729 cases** verified exhaustively.<br>三値素子の全81関数を729条件で検証。 |
+| [N6 → 6N](research/n6-6n/README.md) | **19,683 functions with three independently configured cells** on an octahedral face, with selectable ordered input sources and a fixed final output. The elementary N6 has 81 functions.<br>正八面体の三角面にある三素子（独立係数・入力選択・固定出力）で二入力三値関数全19,683種類を構成。単体N6は81関数。 |
 | [Weight storage / 重みの収納](research/README.md) | **521 MB → 434 MB** with exact recovery across 210 BitNet matrices.<br>既存の三値重み約20.84億個を追加量子化せずに圧縮し、完全復元。 |
 | [Acoustic engine / 音響エンジン](research/acoustic-engine/README.md) | **24 bytes per preset** across 175 sounds.<br>175音色の設定を計4,200バイトに収納。原録音なしで音を作る予測合成も試作。 |
 | [Lossless audio / 可逆音源圧縮](research/audio-format/README.md) | Compare compressed sizes against FLAC and check bit-exact recovery.<br>FLACとの容量比較と、元のPCMを完全復元できるかの検証。 |
 
 **Illustrated introduction / 図解** · [English PDF](docs/tria/introduction.en.pdf) · [日本語 PDF](docs/tria/introduction.ja.pdf)  
 **Paper / 論文** · [English PDF](docs/tria/paper.en.pdf) · [日本語 PDF](docs/tria/paper.ja.pdf)  
-**Reproduction / 追試** · [Data and code / データとコード](research/README.md)
+**Reproduction / 追試** · [Data and code / データとコード](research/README.md)  
+**New: N6/6N integrated preprint v1.0 / 新着：統合学術論文** · [Research overview / 研究概要](research/n6-6n/README.md) · [English PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-EN.pdf) · [日本語 PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-JA.pdf)
 
 ## English
 
@@ -80,7 +82,7 @@ Six N6 elements connected in an octahedral arrangement form a **6N** unit. By co
 
 TRIA is not just a proposal for an AI architecture. Its research has produced mathematical results, working prototypes, and model integration experiments in several fields.
 
-- **Ternary circuits, memory, and active pipes.** N6 has two inputs and four ternary coefficients, giving 81 distinct functions verified across all 729 input/configuration combinations. Of the 81 N6 configurations, 16 can each construct all 19,683 two-input ternary truth tables under unrestricted finite composition, fan-out and input reuse. This does not mean that a single N6 or a fixed 6N circuit implements all of them. Connecting elements creates branches, merges, and feedback-based state retention. An octahedral 6N unit contains six N6 elements and 24 ternary coefficients. Connections can also be made into processing elements, so information can be compared and routed while it travels.
+- **Ternary circuits, memory, and active pipes.** N6 has two inputs and four ternary coefficients, giving 81 distinct functions verified across all 729 input/configuration combinations. Of the 81 N6 configurations, 16 can each construct all 19,683 two-input ternary truth tables under unrestricted finite composition, fan-out and input reuse. A single N6 does not implement all of them. A later exhaustive construction reaches every two-input truth table using three independently configured cells on a 6N triangular face, with selectable ordered input sources and a fixed final output. This result does not apply to arbitrary fixed coefficients and fixed ports; see the [integrated study](research/n6-6n/README.md). Connecting elements creates branches, merges, and feedback-based state retention. An octahedral 6N unit contains six N6 elements and 24 ternary coefficients. Connections can also be made into processing elements, so information can be compared and routed while it travels.
 - **Reversible weight compression and direct computation.** All 2,084,044,800 existing ternary weights across 210 BitNet matrices were repacked from 521,011,200 to 434,390,400 bytes (16.63% less), with exact inverse recovery reported for every matrix. Five ternary values fit in one byte. Packed values can be used by lookup-table (LUT) computation without expanding the entire weight array. No additional quantization is introduced by this lossless repacking; conversion from general BF16 weights into a finite multi-beat representation is a separate approximation.
 - **Large models and memory.** A Gemma 4 12B model was converted from approximately 23.92 GB to 5.83 GB, including the multimodal weight sections. Full 48-layer inference and Japanese generation through the TRIA connection path were reported. TRIA also has a dedicated KV memory mechanism for retaining and reusing processed context, designed to work in conjunction with its own Core. A functioning prototype is operating in the development environment (developer report). It remains under research: my current experimental environment is rather modest, so larger-scale validation is not yet sufficient for public release. TRIA's dedicated Core and the KV mechanism's implementation, technical details, settings and reproduction data are not being released at this stage. The weight storage format or a converter alone, or simple attachment to an existing kernel, cannot reproduce this TRIA-specific mechanism.
 - **An independent computation unit in Rust.** The implementation available in this repository is **TRIA Compute RS v0.3.2**, a Rust module with an embedded Skill ROM, CLI and MCP server. It provides 39 operation entries and 3 Skill ROM tools. TRIA's research separates numerical and symbolic calculation from probabilistic language generation. The 417-operation count in the historical Python Compute 2.22 research inventory refers to a different earlier implementation, not the currently distributed Rust module.
@@ -117,7 +119,7 @@ N6は、−1、0、+1の三つの値を取り得る二つの入力を、四つ�
 
 TRIAはAIの構造を提案するだけの研究ではありません。三値演算の数学的検証から、実際のソフトウェア試作、既存モデルの変換・接続まで、さまざまな分野で具体的な成果が得られています。
 
-- **三値回路・記憶・演算パイプ：** N6は2入力・4三値係数によって81種類の異なる関数を実現し、729通りの入力・設定の全数検証を行いました。自由な有限回路合成・分岐・入力再利用を認める条件では、16種類のN6設定それぞれから全19,683種類の二入力三値関数を構成できます。単一N6や固定配線の6N一基がすべての関数を実装するという意味ではありません。素子をつないで枝分かれ・合流・帰還による状態保持を構成し、正八面体状の6Nでは6個のN6に24係数を持たせます。さらに接続するパイプ自体を演算素子として使い、情報を送りながら比較や経路選択を行う構造も研究しています。
+- **三値回路・記憶・演算パイプ：** N6は2入力・4三値係数によって81種類の異なる関数を実現し、729通りの入力・設定の全数検証を行いました。自由な有限回路合成・分岐・入力再利用を認める条件では、16種類のN6設定それぞれから全19,683種類の二入力三値関数を構成できます。単一N6が全関数を実装するわけではありません。その後の全数構成試験では、6Nの三角面内の三素子に独立係数と順序付き入力元選択を認め、固定出力位置で全関数を実現しました。任意の固定係数・固定入力端子で万能になるという意味ではありません。詳細は[統合研究](research/n6-6n/README.md)を参照してください。素子をつないで枝分かれ・合流・帰還による状態保持を構成し、正八面体状の6Nでは6個のN6に24係数を持たせます。さらに接続するパイプ自体を演算素子として使い、情報を送りながら比較や経路選択を行う構造も研究しています。
 - **重みの可逆圧縮と直接演算：** BitNetの210行列、2,084,044,800個の既存三値重みを、521,011,200バイトから434,390,400バイトへ再符号化。16.63%削減し、全行列の逆変換完全一致が報告されています。1バイトに5個の三値を格納でき、全重みを展開せず圧縮形式のままLUT（演算表）で処理する方式も研究しました。この可逆収納に追加量子化はありません。一般のBF16重みから有限の多拍三値への変換は、これとは別の近似処理です。
 - **大規模モデルとメモリ：** Gemma 4 12Bを、マルチモーダル用の重み区画も含めて約23.92GBから約5.83GBのROMに変換。全48層を通した推論とTRIAの接続経路を使った日本語生成が報告されています。TRIAには処理済み文脈を保持・再利用する独自のKV記憶機構があり、専用Coreと連携して開発環境での稼働を確認しています（開発者報告）。ただし研究継続中です。何しろ現在の実験環境が貧弱で、十分な規模の検証を行えていないため、まだ公開できる段階ではありません。専用CoreおよびKV機構の詳細方式・実装・設定・再現データは現時点では非公開です。重みの収納形式・コンバーターだけ、あるいは既存カーネルへの単純な接続では、このTRIA固有の機構を再現できません。
 - **独立したRust演算ユニット：** このリポジトリで提供している実装は、Skill ROM・CLI・MCPサーバーを内蔵した**Rust版TRIA Compute RS v0.3.2**です。39操作とSkill ROMの3ツールを備えています。TRIAでは数値・数式などの決定論的演算を言語モデルの確率的な生成から分離します。旧研究のPython版Compute 2.22で記録された417演算は別の実装の目録であり、現在掲載しているRust版の演算数ではありません。
@@ -303,6 +305,7 @@ The illustrated papers and short introductions are available as PDFs in English 
 |---|---|---|
 | TRIA (v1.7) | [English](docs/tria/introduction.en.pdf) · [日本語](docs/tria/introduction.ja.pdf) | [English](docs/tria/paper.en.pdf) · [日本語](docs/tria/paper.ja.pdf) |
 | Memory Vault & Work-Control Harness (paper v2.3) | [English](docs/precursor/introduction.en.pdf) · [日本語](docs/precursor/introduction.ja.pdf) | [English](docs/precursor/paper.en.pdf) · [日本語](docs/precursor/paper.ja.pdf) |
+| N6 / 6N integrated preprint (v1.0 review candidate) | [Research overview / 研究概要](research/n6-6n/README.md) | [English](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-EN.pdf) · [日本語](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-JA.pdf) |
 
 [SHA-256 checksums / 照合用ハッシュ](docs/SHA256SUMS.txt) · [Attribution and license scope / 帰属・許諾範囲](docs/NOTICE.md)
 
@@ -314,8 +317,9 @@ The illustrated papers and short introductions are available as PDFs in English 
 |---|---|
 | TRIA v1.7 | [ZIP](research/TRIA-Formal-Research-v1.7-Public-Scope-DAI0654-TRIA-Apache-2.0.zip) |
 | Memory Vault & Work-Control Harness v2.4 | [ZIP](research/Vault-Harness-Formal-Research-v2.4-DAI0654-TRIA-Precursor-Only-Apache-2.0.zip) |
+| N6 / 6N integrated preprint v1.0 | [ZIP](research/n6-6n/TRIA-N6-6N-Integrated-Formal-Preprint-v1.0-Review-Candidate-DAI-TRIA.zip) · [Checksums](research/n6-6n/SHA256SUMS.txt) |
 
-Both archives contain bilingual paper sources, verification programs, selected synthetic test results, figure-generation inputs, verification records, and reproduction instructions. These are self-contained research supplements for selected mathematical and component tests, not a distribution of external model weights, private records, or the entire TRIA system.
+These archives contain bilingual paper sources, verification programs, selected synthetic test results, figure-generation inputs, verification records, and reproduction instructions. These are self-contained research supplements for selected mathematical and component tests, not a distribution of external model weights, private records, or the entire TRIA system.
 
 日英論文ソース、検証プログラム、公開可能な合成試験結果、図の生成入力、検証記録、再現手順をまとめています。選定された数学・部品試験のための研究資材であり、第三者モデルの重み、私有記録、TRIA全体の実用版は含みません。
 
