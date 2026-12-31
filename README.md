@@ -14,6 +14,18 @@
 
 **−1、0、＋1 の三つで、どこまで作れるか。** AndroidでAIを動かそうと始めたTRIAから、計算・描画・音響を担う小さな演算器が生まれました。三値素子をつないで判断や記憶を組み立てる研究も進めています。
 
+## Research highlights / 研究ハイライト
+
+| Study / 研究 | What to look for / 着眼点 | PDF |
+| :-- | :-- | :-- |
+| [6N-5D](https://github.com/DAI-TRIA/TRIA-6N-Architecture) | Six processors, 15 links. Change the meaning of the fifth coordinate to search or combine states.<br>6基を15本の経路で接続。第5軸の意味を切り替え、状態を検索・集約します。 | [EN](https://github.com/DAI-TRIA/TRIA-6N-Architecture/blob/main/research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-EN.pdf) · [日本語](https://github.com/DAI-TRIA/TRIA-6N-Architecture/blob/main/research/6n-5d/TRIA-6N-5D-Formal-Preprint-v1.0-JA.pdf) |
+| [Tetra-4D](https://github.com/DAI-TRIA/TRIA-6N-Architecture) | What survives when computation stalls? Four processors track elapsed time and memory updates separately.<br>演算が止まっても記憶を保てるか。4基で経過時間と記憶の更新を分けて検証します。 | [EN](https://github.com/DAI-TRIA/TRIA-6N-Architecture/blob/main/research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-EN.pdf) · [日本語](https://github.com/DAI-TRIA/TRIA-6N-Architecture/blob/main/research/tetra-4d/TRIA-Tetra-4D-Formal-Preprint-v1.0-JA.pdf) |
+| [BF16 compression / 可逆圧縮](https://github.com/DAI-TRIA/TRIA-Weight-Compression) | **33.25% less storage** on 21 selected Gemma 4 E4B matrix extracts, with bit-exact recovery.<br>Gemma 4 E4B系の21行列から抽出したデータで、元のビット列を完全復元しながら**容量を33.25%削減**。 | [EN](https://github.com/DAI-TRIA/TRIA-Weight-Compression/blob/main/papers/TRIA-BF16-Lossless-Compression-EN.pdf) · [日本語](https://github.com/DAI-TRIA/TRIA-Weight-Compression/blob/main/papers/TRIA-BF16-Lossless-Compression-JA.pdf) |
+
+**Try the tools / 実験キット** · [Weight24 + GGUF Pipe](https://github.com/DAI-TRIA/TRIA-Weight-Compression#experimental-cli-kits) · [日本語の使い方と注意点](https://github.com/DAI-TRIA/TRIA-Weight-Compression#kits-ja)  
+Weight24 takes raw BF16 data. The follow-up test used 25 tensor extracts. Neither figure describes an entire model.  
+Weight24の入力は生のBF16データです。後続のキット試験は25テンソルの抽出データを使用。いずれもモデル全体の圧縮率ではありません。
+
 ## [TRIA Compute RS](compute/tria-compute-rs/README.md) · v0.3.2
 
 | **989,592 bytes** | **39 operations** | **0 external crates** |
@@ -47,9 +59,6 @@ The repository includes the standalone compute unit and research materials. The 
 
 ここに収録しているのは単体で動く演算器と研究資料です。AI本体は開発中です。
 
-> We’re preparing a kit that lets you compress your own model weights.<br>
-> **お手持ちのモデルの重みを圧縮できるキットを準備中です。**
-
 | Topic / テーマ | Result / 研究結果 |
 | --- | --- |
 | [N6 → 6N](research/n6-6n/README.md) | **19,683 functions with three independently configured cells** on an octahedral face, with selectable ordered input sources and a fixed final output. The elementary N6 has 81 functions.<br>正八面体の三角面にある三素子（独立係数・入力選択・固定出力）で二入力三値関数全19,683種類を構成。単体N6は81関数。 |
@@ -60,7 +69,7 @@ The repository includes the standalone compute unit and research materials. The 
 **Illustrated introduction / 図解** · [English PDF](docs/tria/introduction.en.pdf) · [日本語 PDF](docs/tria/introduction.ja.pdf)  
 **Paper / 論文** · [English PDF](docs/tria/paper.en.pdf) · [日本語 PDF](docs/tria/paper.ja.pdf)  
 **Reproduction / 追試** · [Data and code / データとコード](research/README.md)  
-**New: N6/6N integrated preprint v1.0 / 新着：統合学術論文** · [Research overview / 研究概要](research/n6-6n/README.md) · [English PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-EN.pdf) · [日本語 PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-JA.pdf)
+**N6/6N integrated preprint v1.0 / 統合論文** · [Research overview / 研究概要](research/n6-6n/README.md) · [English PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-EN.pdf) · [日本語 PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-JA.pdf)
 
 ## English
 
