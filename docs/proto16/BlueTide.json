@@ -1,0 +1,53 @@
+{
+  "preset": "fluid_splash",
+  "format": "avi",
+  "width": 960,
+  "height": 540,
+  "frames": 120,
+  "steps": 180,
+  "dt": 0.0166666667,
+  "substeps": 4,
+  "delay_cs": 4,
+  "orbit_deg": 54,
+  "camera": [
+    -2.6,
+    3.4,
+    5.7
+  ],
+  "target": [
+    0,
+    -0.42,
+    0
+  ],
+  "fov": 35,
+  "fluid_grid": [
+    10,
+    13,
+    9
+  ],
+  "floor_reflect": 0.65,
+  "bg_top": "#050d23",
+  "bg_bottom": "#245375",
+  "obstacles": [
+    {
+      "pos": [
+        1.48,
+        -0.54,
+        -0.64
+      ],
+      "radius": 0.81,
+      "color": "#ff803d"
+    },
+    {
+      "pos": [
+        0.11,
+        -0.94,
+        0.87
+      ],
+      "radius": 0.41,
+      "color": "#ef5442"
+    }
+  ],
+  "avi_quality": 94,
+  "acoustic_wet": 0.24
+}

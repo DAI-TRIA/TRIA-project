@@ -1,0 +1,141 @@
+{
+  "width": 800,
+  "height": 450,
+  "frames": 4,
+  "steps": 56,
+  "substeps": 4,
+  "delay_cs": 10,
+  "orbit_deg": 25,
+  "trails": false,
+  "floor": true,
+  "floor_reflect": 0.74,
+  "sample_rate": 44100,
+  "room_reverb": 0.48,
+  "bodies": [
+    {
+      "name": "gold_ball",
+      "shape": "sphere",
+      "pos": [
+        -1.8,
+        1.85,
+        0.2
+      ],
+      "vel": [
+        2.2,
+        0.4,
+        -0.3
+      ],
+      "radius": 0.48,
+      "mass": 1.6,
+      "restitution": 0.86,
+      "color": "#ffd27a",
+      "metal": "gold",
+      "reflectivity": 0.92
+    },
+    {
+      "name": "glass_ball",
+      "shape": "sphere",
+      "pos": [
+        1.75,
+        1.65,
+        -0.15
+      ],
+      "vel": [
+        -2.3,
+        0.6,
+        0.35
+      ],
+      "radius": 0.44,
+      "mass": 1.2,
+      "restitution": 0.88,
+      "color": "#bfe8ff",
+      "ior": 1.52,
+      "reflectivity": 0.78
+    },
+    {
+      "name": "circuit_box",
+      "shape": "box",
+      "pos": [
+        0,
+        2.35,
+        -0.55
+      ],
+      "vel": [
+        0.25,
+        -0.5,
+        0.4
+      ],
+      "ang_vel": [
+        75,
+        110,
+        45
+      ],
+      "size": [
+        0.78,
+        0.78,
+        0.78
+      ],
+      "mass": 1.8,
+      "restitution": 0.72,
+      "color": "#2dd4bf",
+      "texture": "circuit",
+      "tex_scale": 3
+    },
+    {
+      "name": "glow_gong",
+      "shape": "sphere",
+      "pos": [
+        -0.35,
+        0.65,
+        0.85
+      ],
+      "vel": [
+        0.8,
+        1.9,
+        -1.1
+      ],
+      "radius": 0.42,
+      "mass": 1.4,
+      "restitution": 0.84,
+      "color": "#ffb347",
+      "emissive_kelvin": 3200,
+      "emissive_strength": 1.75
+    },
+    {
+      "name": "chrome_ball",
+      "shape": "sphere",
+      "pos": [
+        0.45,
+        -0.95,
+        0.05
+      ],
+      "vel": [
+        -0.4,
+        0,
+        0.1
+      ],
+      "radius": 0.5,
+      "mass": 2,
+      "restitution": 0.85,
+      "color": "#dce8f8",
+      "metal": "chrome",
+      "reflectivity": 0.95
+    }
+  ],
+  "raytrace": true,
+  "camera": [
+    2.6,
+    1.5,
+    6.6
+  ],
+  "target": [
+    0,
+    0.12,
+    0
+  ],
+  "fov": 34,
+  "avi_quality": 97,
+  "room_preset": "studio_booth",
+  "bg_top": "#070e2a",
+  "bg_bottom": "#335b82"
+}

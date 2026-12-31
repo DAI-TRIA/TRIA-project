@@ -14,6 +14,16 @@
 
 **−1、0、＋1 の三つで、どこまで作れるか。** AndroidでAIを動かそうと始めたTRIAから、計算・描画・音響を担う小さな演算器が生まれました。三値素子をつないで判断や記憶を組み立てる研究も進めています。
 
+## 5D in motion / 5Dの動作デモ
+
+| Blue Tide · 1,170 particles / 流体 | Leap · Motion and cloth / 跳躍と布 |
+| :---: | :---: |
+| ![Blue particles cascade around two spheres on a reflective floor](docs/proto16/BlueTide.gif) | ![A caped figure runs and jumps as the camera turns](docs/proto16/Leap.gif) |
+
+[Ray-traced still and scene files / レイトレーシング画像と入力JSON](docs/proto16/README.md)  
+Rendered with **TRIA Compute RS 5D proto16**. The v0.3.2 download below is an earlier build.  
+映像は開発版 **proto16** で生成しました。下の公開ビルド v0.3.2 とは機能が異なります。
+
 ## Research highlights / 研究ハイライト
 
 | Study / 研究 | What to look for / 着眼点 | PDF |

@@ -1,0 +1,19 @@
+{
+  "motion": "run_jump",
+  "time_warp": "bullet_time",
+  "style_s": 0.94,
+  "cape": true,
+  "time_echo": false,
+  "primary_color": "#14dae1",
+  "accent_color": "#ffd76a",
+  "cape_color": "#f94751",
+  "format": "avi",
+  "width": 640,
+  "height": 360,
+  "frames": 64,
+  "delay_cs": 5,
+  "avi_quality": 96,
+  "room_preset": "none",
+  "orbit_deg": 40,
+  "fov": 39
+}
