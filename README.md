@@ -1,30 +1,40 @@
 <a name="tria"></a>
 
-![TRIA — Ternary computing · −1, 0, +1 · Six N6 elements connected as a 6N octahedron](docs/figures/tria-header.svg)
+![TRIA · Ternary computing · Six N6 elements on an octahedron. The orange face connects three cells.](docs/figures/tria-signal.svg)
 
 <p align="center">
-  <a href="#english">English</a> · <a href="#日本語">日本語</a> ·
-  <a href="compute/tria-compute-rs/README.md">Compute RS</a> ·
-  <a href="research/n6-6n/README.md">N6 / 6N research</a> ·
-  <a href="#operation-catalog">39 operations / 全操作</a> ·
-  <a href="LICENSE">Apache 2.0</a>
+  <a href="#日本語">日本語</a>　 /　 <a href="#english">English</a>　 /　 <a href="docs/proto16/README.md">5D Gallery</a>　 /　 <a href="https://github.com/DAI-TRIA/TRIA-Codec-RS">Codec</a>　 /　 <a href="https://github.com/DAI-TRIA/TRIA-Vault">Vault</a>　 /　 <a href="LICENSE">Apache 2.0</a>
 </p>
 
-**How much can you build with three values?** TRIA started with a question about running AI on Android. Today you can try its Rust tools for exact arithmetic, drawing and sound, and explore how connected ternary elements handle decisions and memory.
+<h2 align="center">−1、0、＋1。三つの値で、どこまで作れるか。</h2>
+<p align="center"><b>How far can three values take us?</b></p>
 
-**−1、0、＋1 の三つで、どこまで作れるか。** AndroidでAIを動かそうと始めたTRIAから、計算・描画・音響を担う小さな演算器が生まれました。三値素子をつないで判断や記憶を組み立てる研究も進めています。
+<p align="center">
+<a href="https://github.com/DAI-TRIA/TRIA-6N-Architecture/tree/main/research/n6-6n/lean4"><img width="32%" alt="Lean 4 proof for all 19,683 two-input ternary functions" src="docs/figures/tria-proof.svg"></a>
+<a href="compute/tria-compute-rs/README.md"><img width="32%" alt="Compute RS v0.3.2 · 39 Rust operations" src="docs/figures/tria-compute.svg"></a>
+<a href="https://github.com/DAI-TRIA/TRIA-Weight-Compression"><img width="32%" alt="BF16 · 33.25% less storage across 21 selected extracts" src="docs/figures/tria-weight.svg"></a>
+</p>
 
-## 5D in motion / 5Dの動作デモ
+**オレンジの三角形に注目。** 頂点にある三つのN6は、それぞれ係数と入力を選べます。信号を再利用でき、外部定数を使わないこの回路では、二入力三値関数の全19,683通りを作れます。二素子では、両方の入力が −1 のときだけ 0、残りは −1 を返す関数に届きません。
+
+**Look at the orange triangle.** Its three N6 cells cover every two-input ternary function. Each cell chooses its own coefficients and ordered inputs. Signals can be reused, with no external constants. Two cells cannot return 0 at (−1, −1) and −1 everywhere else.
+
+[**Lean 4 · 証明を実行 / Run the proof**](https://github.com/DAI-TRIA/TRIA-6N-Architecture/tree/main/research/n6-6n/lean4)　·　[**Zenodo · 論文 / Preprint v1.1**](https://zenodo.org/records/25843024)　·　[**Rust · 全39操作 / Operations**](#operation-catalog)
+
+## 5D in motion　/　流体と布の動きを見る
 
 | Blue Tide · 1,170 particles / 流体 | Leap · Motion and cloth / 跳躍と布 |
 | :---: | :---: |
-| ![Blue particles cascade around two spheres on a reflective floor](docs/proto16/BlueTide.gif) | ![A caped figure runs and jumps as the camera turns](docs/proto16/Leap.gif) |
+| [![Blue Tide · 1,170 particles](docs/proto16/BlueTide.gif)](docs/proto16/BlueTide.json) | [![Leap · running figure and cloth simulation](docs/proto16/Leap.gif)](docs/proto16/Leap.json) |
 
 [Ray-traced still and scene files / レイトレーシング画像と入力JSON](docs/proto16/README.md)  
 Rendered with **TRIA Compute RS 5D proto16**. The v0.3.2 download below is an earlier build.  
 映像は開発版 **proto16** で生成しました。下の公開ビルド v0.3.2 とは機能が異なります。
 
 ## Research highlights / 研究ハイライト
+
+TRIA began with a question about running AI on Android. These studies explore compact circuits, memory and storage.  
+AndroidでAIを動かそうと始めたTRIA。演算回路、記憶、重みの保存をどこまで小さくできるか、実験を重ねています。
 
 | Study / 研究 | What to look for / 着眼点 | PDF |
 | :-- | :-- | :-- |
@@ -79,7 +89,8 @@ The repository includes the standalone compute unit and research materials. The 
 **Illustrated introduction / 図解** · [English PDF](docs/tria/introduction.en.pdf) · [日本語 PDF](docs/tria/introduction.ja.pdf)  
 **Paper / 論文** · [English PDF](docs/tria/paper.en.pdf) · [日本語 PDF](docs/tria/paper.ja.pdf)  
 **Reproduction / 追試** · [Data and code / データとコード](research/README.md)  
-**N6/6N integrated preprint v1.0 / 統合論文** · [Research overview / 研究概要](research/n6-6n/README.md) · [English PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-EN.pdf) · [日本語 PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-JA.pdf)
+**N6/6N · [v1.1 on Zenodo / 形式検証付き最新版](https://zenodo.org/records/25843024)**  
+**Archive / 原版 v1.0** · [Research overview / 研究概要](research/n6-6n/README.md) · [English PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-EN.pdf) · [日本語 PDF](research/n6-6n/TRIA-N6-6N-Integrated-Preprint-v1.0-JA.pdf)
 
 ## English
 
