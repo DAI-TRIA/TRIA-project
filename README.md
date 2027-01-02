@@ -31,6 +31,16 @@
 Rendered with **TRIA Compute RS 5D proto16**. The v0.3.2 download below is an earlier build.  
 映像は開発版 **proto16** で生成しました。下の公開ビルド v0.3.2 とは機能が異なります。
 
+## TRIA Engine in motion / 開発中の物理演算エンジン
+
+[![TRIA Motion Study · development build v2.21.6](docs/motion/TRIA-Motion-Study-preview.gif)](docs/motion/TRIA-Motion-Study-v2.21.6.mp4)
+
+**[Full video (MP4) / 動画本編（MP4）](docs/motion/TRIA-Motion-Study-v2.21.6.mp4)** · 14 s · 1280 × 720 · 60 fps · Silent / 無音
+
+開発中の物理演算エンジン **TRIA Engine v2.21.6** を用いた動作研究。走る・お辞儀・旋回・手を振る動作を、物理演算とキーフレームを組み合わせて表現した映像デモです。エンジン本体や未公開実装を配布するものではありません。
+
+A motion study using the **TRIA Engine v2.21.6** physics engine currently in development. Running, bowing, turning and waving are demonstrated using physics and keyframes. This is a video demonstration, not a release of the engine or its unpublished implementation.
+
 ## Research highlights / 研究ハイライト
 
 TRIA began with a question about running AI on Android. These studies explore compact circuits, memory and storage.  
